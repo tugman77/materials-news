@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:06:47 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:05:01 +0900</lastBuildDate>
+    <item>
+      <title>국내생산세액공제, 적자기업 지원 쟁점</title>
+      <link>https://www.materialtimes.co.kr/news/2026-11-30-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-30-0.html</guid>
+      <category>글로벌</category>
+      <description>반도체·핵심소재 등을 대상으로 하는 국내생산세액공제 논의에서 적자기업 지원 방식이 쟁점으로 남았다. 직접환급·공제권 양도 요구와 선지급 방안이 제시됐지만 구체적인 제도는 확정되지 않았다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>포스코 임금합의안 가결, 조인식 예정</title>
+      <link>https://www.materialtimes.co.kr/news/2026-11-30-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-30-1.html</guid>
+      <category>산업재</category>
+      <description>포스코 임금협약 2차 잠정합의안이 조합원 투표에서 가결됐다. 기본임금 인상과 일시금 지급에 합의했으며, 노사는 12월 초순 조인식을 진행할 전망이다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>포르툼, 재활용 금속 고객용 시료 생산</title>
+      <link>https://www.materialtimes.co.kr/news/2026-11-30-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-30-2.html</guid>
+      <category>희귀금속</category>
+      <description>포르툼이 핀란드에서 재활용 원료로 배터리급 황산니켈·황산코발트·수산화리튬 고객용 시료를 생산했다. 파일럿 결과이며 생산량과 회수율, 고객사는 공개되지 않았다.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>가봉 원광 수출금지, 망간 가공 재편</title>
       <link>https://www.materialtimes.co.kr/news/2026-11-29-0.html</link>
@@ -222,30 +246,6 @@
       <category>반도체소재</category>
       <description>엔비디아(NVIDIA)가 AI 가속기 수요에 대응해 기판·첨단 패키징 분야에서 복수의 공급사와 다년 계약을 확대했다. 킨서스인터커넥트(Kinsus)는 전용 ABF 기판 생산 능력을 현재의 3.5배 이상으로 늘리고, 삼성전기는 기존 협약을 개정해 생산 운영 역량을 강화한다.</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>글로벌파운드리, 미·일 공동 210억 달러 뉴욕 300mm 팹 착공</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-20-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-20-2.html</guid>
-      <category>글로벌</category>
-      <description>글로벌파운드리(GlobalFoundries)가 2026년 11월 19일 미국 뉴욕 몰타 부지에서 미·일 공동 이니셔티브 첫 번째 300mm 반도체 팹 착공식을 개최했다. 일본이 최대 210억 달러를 투자하고 뉴욕주가 5억 7,000만 달러의 인센티브를 지원한다.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>지멘스, SoC 검증사 브레커 버리피케이션 추가 인수</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-19-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-19-0.html</guid>
-      <category>반도체소재</category>
-      <description>지멘스(Siemens)가 SoC(시스템온칩) 수준 검증 전문사 브레커 버리피케이션 시스템즈(Breker Verification Systems)를 인수하기로 합의했다. 라우터바흐(Lauterbach) 인수 발표에 이은 두 번째 EDA 포트폴리오 확장으로, AI·HPC 반도체 복잡도 증가에 대응하는 행보다.</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>폐EV 배터리 재활용 ESS 상용화 가속</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-19-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-19-1.html</guid>
-      <category>산업재</category>
-      <description>캐나다 모멘트 에너지(Moment Energy)가 UL 9540 인증을 획득한 폐EV 배터리 기반 ESS 시스템 '노바(Nova)'를 11월 17일 공개했다. 호주 뉴사우스웨일스대(UNSW)는 기존 10시간 대비 95.5% 빠른 3분 배터리 건강도 진단 기술을 개발해 상용화 기반을 마련하고 있다.</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
