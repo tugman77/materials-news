@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:05:01 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:05:11 +0900</lastBuildDate>
+    <item>
+      <title>지질연 연구진, 광물 추적성 전략 제시</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-01-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-01-0.html</guid>
+      <category>희귀금속</category>
+      <description>한국지질자원연구원 연구자들이 신간을 통해 공급처 다변화와 국내 가공, 회수 체계를 연결하는 자원안보 전략을 제시했다. 광물별 공정 의존도를 파악하고 원산지·유통 경로를 추적하는 역량을 강조했다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>폴더블 소재, 반복 굴곡 내구성 과제</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-01-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-01-1.html</guid>
+      <category>산업재</category>
+      <description>플렉서블 디스플레이 공급망에서 커버유리와 투명 필름, 광학 부품의 반복 굴곡 성능이 주요 과제로 제시됐다. 소재 채택 여부와 패널사의 투자 일정은 구분해 살펴야 할 변수다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>남아공 버지니아, 액화헬륨 생산 개시</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-01-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-01-2.html</guid>
+      <category>희귀금속</category>
+      <description>남아공 버지니아 가스 프로젝트가 시운전을 마치고 액화헬륨 생산에 들어갔다. 기존 계약에 따른 첫 공급을 준비 중이며, 설계 생산능력 도달과 실제 수출 실적은 추가 확인이 필요하다.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>국내생산세액공제, 적자기업 지원 쟁점</title>
       <link>https://www.materialtimes.co.kr/news/2026-11-30-0.html</link>
@@ -222,30 +246,6 @@
       <category>반도체소재</category>
       <description>일본 소재 기업 아데카(ADEKA)가 차세대 로직 IC 양산에 대응하는 ALD(원자층 증착) 소재 공급망을 완비했다. 사이타마 R&amp;D 거점에서 대만 양산 거점까지 이어지는 일관 체계를 갖추고 고객의 소량 초기 평가부터 대규모 양산 수요까지 단계적으로 대응할 방침이다.</description>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>성균관대, 실리콘 음극 수명 대폭 늘리는 전해액 개발</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-21-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-21-2.html</guid>
-      <category>산업재</category>
-      <description>성균관대 연구팀이 참여한 국제 공동연구팀이 실리콘 음극 내부에 탄력 있는 보호층을 형성하는 신규 전해액을 개발했다. 200회 충·방전 후 용량 유지율이 기존 4%에서 57% 이상으로 높아져 고용량 배터리의 실리콘 음극 상용화에 기여할 것으로 기대된다.</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>삼성SDI, 미국 LFP 셀로 주피터파워에 16GWh 공급 계약</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-20-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-20-0.html</guid>
-      <category>산업재</category>
-      <description>삼성SDI가 블랙록 산하 에너지저장 개발사 주피터파워(Jupiter Power)와 16GWh 규모의 LFP 배터리 공급 계약을 체결했다. 인디애나주 공장에서 생산되는 각형 LFP 셀로, 2029년부터 3년에 걸쳐 납품된다.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>NVIDIA, 기판·패키징 공급망 다년 계약 대규모 확대</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-20-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-20-1.html</guid>
-      <category>반도체소재</category>
-      <description>엔비디아(NVIDIA)가 AI 가속기 수요에 대응해 기판·첨단 패키징 분야에서 복수의 공급사와 다년 계약을 확대했다. 킨서스인터커넥트(Kinsus)는 전용 ABF 기판 생산 능력을 현재의 3.5배 이상으로 늘리고, 삼성전기는 기존 협약을 개정해 생산 운영 역량을 강화한다.</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>

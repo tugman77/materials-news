@@ -1,0 +1,926 @@
+{
+  "date": "2026-12-01",
+  "collected_at": "2026-12-01 03:00 KST",
+  "total_count": 101,
+  "topics": {
+    "반도체소재부품장비": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "[뉴스이슈&amp;비즈] D램·HBM·낸드 수성 골든타임 1~2년…&quot;K-반도체, 곧 위...",
+        "summary": "특위는 메모리 수성과 함께 첨단 파운드리 진입, 첨단 패키징 레퍼런스 확보, AI 반도체 연구 거점, 소재·부품·장비 개발, 반도체 인력 확보를 대응 과제로 제시했다. 첨단 파운드리는 2027년, 첨단 패키징은 2028년까지... ",
+        "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82167",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "“AI분야 수출액 10억당 일자리 창출 2.5명 그쳐… 車의 절반 이하”",
+        "summary": "한은은 “소재, 부품, 장비 등 반도체 분야의 국내 협력업체도 공동 기술 개발이나 성능 검증 등을 지원해 해외 AI 공급망에 참여할 수 있는 기회를 줘야 한다”고 제언했다.",
+        "link": "https://n.news.naver.com/mnews/article/020/0003766332?sid=101",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "호남의 위기, 전략산업 육성으로 극복해야",
+        "summary": "반도체 생산시설 유치에 그치지 않고 소재·부품·장비 기업과 연구기관, AI 데이터센터 등 연관 산업을 함께 육성해야 한다. 지역 대학과 기업을 연계해 전문인력을 양성하고 청년들이 고향에서 일하고 정착할 수 있는... ",
+        "link": "http://www.kwangju.co.kr/article.php?aid=1796051400805863074",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "엑스게이트·아이씨티케이 30% 급등…양자보안주 강세",
+        "summary": "21위 한국첨단소재는 29.83% 상승했다. 광통신 관련 기술을 보유한 기업으로, 양자통신과 보안 관련... 반도체 장비와 전자부품 관련 기업도 상승률 상위 50종목에 이름을 올렸다. 38위 엑시콘은 18.13% 상승한... ",
+        "link": "http://www.kjdaily.com/article.php?aid=1796051307693991276",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "아톤·KH바텍 회전율 47%·38%…손바뀜 활발",
+        "summary": "지난 27일(현지시간) 뉴욕증시에서 나스닥 종합지수는 2.31%, 필라델피아 반도체지수는 4.69% 올랐다.... 증시 전반이 강세를 보인 가운데 로봇과 전자부품 관련 종목에서도 손바뀜이 활발했다. 9위 KH바텍의... ",
+        "link": "http://www.kjdaily.com/article.php?aid=1796051422693992276",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "韓 메모리 종착지 보니…수출처 다변화에도 결국 美 빅테크로",
+        "summary": "포토레지스트(95%), 테스터(90%), 웨이퍼 가공장비(81%)가 특히 높았다. 세계 공급망 자체도 소수 기업이... 극자외선(EUV) 노광장비는 ASML이 독점 공급한다. 연구진은 “특정 국가나 기업에서 발생한 공급 차질이 글로벌... ",
+        "link": "https://n.news.naver.com/mnews/article/018/0006417530?sid=101",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "삼양그룹, ‘스페셜티 소재’로 체질 전환 속도",
+        "summary": "삼양엔씨켐은 일본이 독점하던 반도체 포토레지스트(PR) 핵심 소재를 국산화해 연 2000억원 규모 물량을 소화하는 국내 최대 생산 설비를 갖췄으며, 극자외선(EUV)과 차세대 유리기판용 소재 개발에 집중하고 있다.... ",
+        "link": "https://n.news.naver.com/mnews/article/081/0003704285?sid=101",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "토종 반도체 포토레지스트 원소재 업계도 '호황'",
+        "summary": "JSR은 지난 9월 충북 청주 오창에 극자외선(EUV) 금속산화물 기반 포토레지스트(MOR) 공장을 준공했다. 글로벌 PR 완제품 시장은 TOK, 신에츠화학, JSR, 후지필름, 스미토모화학, 큐니티 등이 주도한다. 국내에서 PR을... ",
+        "link": "https://www.thelec.kr/news/articleView.html?idxno=65954",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "송창록 SK머티리얼즈 퍼포먼스 대표 &quot;반도체용 신너 첫 출하…성장 기반...",
+        "summary": "초고순도 신너는 포토(Photo) 공정에서 포토레지스트의 균일한 웨이퍼 도포와 잔여물 제거·세정 등에... 한편 SK머티리얼즈 퍼포먼스는 PR·BARC·SOC 등 포토 소재로 다진 고분자 바인더 기술을 토대로 EUV PR과 어드밴스드... ",
+        "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=302712",
+        "published": "2026-11-24"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "&quot;반도체 끌고 中 매각 밀었다&quot;…동진쎄미켐, 3분기 호실적 [실적why]",
+        "summary": "EUV 납품 이어 美 신너 양산…체질 전환 시험대 회사는 성장 축을 넓히고 있다. 동진쎄미켐 측은 지난달... &lt;용어설명&gt; ■ 감광액 감광액(포토레지스트·PR:Photoresist)은 빛을 받으면 화학적 성질이 변하는 감광성... ",
+        "link": "https://n.news.naver.com/mnews/article/421/0009306018?sid=101",
+        "published": "2026-11-24"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "코스피200 주요 ETF 거래 16.6%↓…반도체 4종 12.8%↑",
+        "summary": "31~35위에는 KODEX 2차전지산업레버리지, TIGER 배당커버드콜액티브, TIGER SK하이닉스단일종목레버리지, SOL AI반도체소부장, HANARO Fn K-반도체가 이름을 올렸다. 36~40위는 KODEX AI전력핵심설비, KODEX... ",
+        "link": "http://www.kjdaily.com/article.php?aid=1796052381693898276",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "SK하이닉스 레버리지 ETF 20%↑…반도체 상품 강세",
+        "summary": "41~45위는 TIGER 코리아테크액티브(9.01%), 1Q K반도체TOP2+(9.00%), PLUS AI반도체소부장액티브(9.00%), SOL AI반도체TOP2플러스(8.99%), KIWOOM 글로벌MLCC&amp;AI기판TOP4+(8.81%) 순이다. 46~50위에는 ACE K반도체TOP2+(8.66%), TIGER... ",
+        "link": "http://www.kjdaily.com/article.php?aid=1796052102693906276",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "김민석 “반도체 초과세수, 국민배당 검토” 국힘 “기승전 돈 뿌리기”",
+        "summary": "김 대표는 이날 천안에서 반도체 소부장 기업 간담회를 마친 뒤 기자들과 만나서도 “최근 한국 경제를 선도하고 있는 반도체 경제의 성과, 이것을 지속 가능하게 확산·공유하는 게 한국 경제의 과제”라며 “원칙적... ",
+        "link": "https://n.news.naver.com/mnews/article/025/0003569094?sid=100",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "[사설]5대 산업 절반 불과한 AI 수출 고용창출 효과… ‘소부장’ 키워...",
+        "summary": "한국산 반도체가 해외 소부장(소재·부품·장비) 기업들의 배만 불려준다는 평가도 나오고 있다. 우리가 반도체 강국 지위를 유지하면서 미래 AI 공급망 경쟁 주도권을 잃지 않으려면 우선 핵심 부품과 소재의 국산화부터... ",
+        "link": "https://n.news.naver.com/mnews/article/020/0003766319?sid=110",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "대구시, '반도체 기술개발 얼라이언스' 공식 출범… 5년간 84억 원 투입",
+        "summary": "핵심 소재인 블랭크마스크 전문기업 ㈜에스앤에스텍이, 부회장사에는 반도체 검사·패키징 장비 기업... 특히 이번 얼라이언스 출범은 기존 자동차 부품과 기계 등 전통 제조업 중심이었던 대구의 산업 구조를 첨단 기술... ",
+        "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313160",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "[fn광장] 韓日 서로의 빈틈",
+        "summary": "이들 기업이 일본의 반도체 패권을 허무는 동안 일본의 소재·부품·장비 기업들은 전혀 다른 영토에 깃발을... 사흘 뒤 이재용 삼성전자 회장은 요코하마의 첨단 반도체 패키징 연구소를 찾았다. 최근엔 최태원 SK그룹... ",
+        "link": "https://n.news.naver.com/mnews/article/014/0005611978?sid=110",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "'국민배당' 꺼낸 김민석, 장동혁 향해 &quot;고민에 참여해주면 좋은 거 아닌...",
+        "summary": "박동일 산업통상부 차관은 정부가 내년 차세대 메모리와 첨단 패키징 등 핵심 공정에 쓰이는 장비·소재 기술 개발에 약 6600억원을 투자할 계획이라고 밝혔다. 아산에는 소부장 기업이 개발한 기술을 시험할 수 있는 첨단... ",
+        "link": "https://n.news.naver.com/mnews/article/015/0005360141?sid=100",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "각개전투 넘어 기술동맹으로…대구 반도체 기업들의 ‘동반성장’ 승부...",
+        "summary": "◆앵커기업이 끌고, 중소기업이 밀고반도체는 설계부터 소재·부품·장비, 생산, 패키징에 이르기까지 각 분야의 기술이 유기적으로 맞물리는 산업이다. AI 반도체와 첨단패키징 등 차세대 기술 경쟁이 치열해지면서... ",
+        "link": "https://www.yeongnam.com/web/view.php?key=20261130029383844",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "김민석, 소부장 기업 찾아 \"반도체 성과 공유·확산 고민\" - 연합뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4c2xFSXYyTFhEdG8xQ0VOekVTc0FKT2Rvb0t1RVlXVXJHaHVENFpWamlWbmdGMTduNkhJaTFNUHNCeEN0aEM4aS1lRE1UZFlFYlR4VWlHTTU5WlRwZmYzVNIBYEFVX3lxTFB4c2xFSXYyTFhEdG8xQ0VOekVTc0FKT2Rvb0t1RVlXVXJHaHVENFpWamlWbmdGMTduNkhJaTFNUHNCeEN0aEM4aS1lRE1UZFlFYlR4VWlHTT",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4c2xFSXYyTFhEdG8xQ0VOekVTc0FKT2Rvb0t1RVlXVXJHaHVENFpWamlWbmdGMTduNkhJaTFNUHNCeEN0aEM4aS1lRE1UZFlFYlR4VWlHTTU5WlRwZmYzVNIBYEFVX3lxTFB4c2xFSXYyTFhEdG8xQ0VOekVTc0FKT2Rvb0t1RVlXVXJHaHVENFpWamlWbmdGMTduNkhJaTFNUHNCeEN0aEM4aS1lRE1UZFlFYlR4VWlHTTU5WlRwZmYzVA?oc=5",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "국립목포대, '서남권 반도체 소부장 육성 포럼' 개최 - 전자신문",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CbzZEbU1VbFB1elhFS2JDdlhsdmRMQjRoNFNkbTJVUC1seVJFOXl3WVNXb1RmMmpBWmxRRjlCTUx2NW14R0l6Y2pNa0RiZw?oc=5\" target=\"_blank\">국립목포대, '서남권 반도체 소부장 육성 포럼' 개최</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CbzZEbU1VbFB1elhFS2JDdlhsdmRMQjRoNFNkbTJVUC1seVJFOXl3WVNXb1RmMmpBWmxRRjlCTUx2NW14R0l6Y2pNa0RiZw?oc=5",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "목포시, 광주 반도체 클러스터 연계 소부장 산업 육성 나선다 - 뉴스21 통신",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE85MlVsTlFOc0lvWGlBWk9aNG1yeTFRcWFIZWdqZ25va2s4amhkYUgyc1NmalQwX0liLS1hRk9ybWZRbzk2SzZyNTh0TkFobWNPemxtaVpB?oc=5\" target=\"_blank\">목포시, 광주 반도체 클러스터 연계 소부장 산업 육성 나선다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스21 통신</font>",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85MlVsTlFOc0lvWGlBWk9aNG1yeTFRcWFIZWdqZ25va2s4amhkYUgyc1NmalQwX0liLS1hRk9ybWZRbzk2SzZyNTh0TkFobWNPemxtaVpB?oc=5",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "반도체소재부품장비",
+        "title": "천안·아산 7개 산단, 반도체 후공정 소부장 특화단지 지정 - 수소신문",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE14a2JjNHBjQy1HNVBIT2lrMVl0S0YtQktMZXFkbHZoUm5vTHZ0TVZ2cmFDR0ZMMkdsR0QwSmZwTGUyOW91czNrTzBrWDdWUnRuSXhNczY1eWhCYmt0SUk2MEFsR0I3c3JTaGY3emtWLUnSAXRBVV95cUxOb2NveDBSdGZGX0dwSmZhRkJfb1NsV1ZXeDcyeEJpYktadXpCdzBWaV9SVkhsckFWYy01QXZQX2NKQ2tPaHRvZ1",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14a2JjNHBjQy1HNVBIT2lrMVl0S0YtQktMZXFkbHZoUm5vTHZ0TVZ2cmFDR0ZMMkdsR0QwSmZwTGUyOW91czNrTzBrWDdWUnRuSXhNczY1eWhCYmt0SUk2MEFsR0I3c3JTaGY3emtWLUnSAXRBVV95cUxOb2NveDBSdGZGX0dwSmZhRkJfb1NsV1ZXeDcyeEJpYktadXpCdzBWaV9SVkhsckFWYy01QXZQX2NKQ2tPaHRvZ1otaWFFUzFLWTNkVTdZY29GUWtNbEllTHEzcGprYk9Vd3I4dmFFazVjMjBpUw?oc=5",
+        "published": "2026-11-25"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "반도체소재부품장비",
+        "title": "NIST Submits Streamlined Supply Chain Information Collection Request to OMB - CASRAI",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQNS1lZzBlQlNpZDR2LXIxRnBfTkR4MzBaTVFQR1ZoX0JBTURYdGZleWtWRFlfemJCTjJJaWdIcnU2NkxpQ0g3b2Zrd0hDQVRQOWJUM0dBcVliTW03YlptWXBheml3UnZlaXFaM2JoNGFBMWo5WVdYS29KbTVKMk9WRW5GYllYck0xX1RSdVF3RG1ZMk5BN0E?oc=5\" target=\"_blank\">NIST Submits Streamlined",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNS1lZzBlQlNpZDR2LXIxRnBfTkR4MzBaTVFQR1ZoX0JBTURYdGZleWtWRFlfemJCTjJJaWdIcnU2NkxpQ0g3b2Zrd0hDQVRQOWJUM0dBcVliTW03YlptWXBheml3UnZlaXFaM2JoNGFBMWo5WVdYS29KbTVKMk9WRW5GYllYck0xX1RSdVF3RG1ZMk5BN0E?oc=5",
+        "published": "2026-11-28"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "반도체소재부품장비",
+        "title": "10 BEST Semiconductor Equipment Supplier Rankings for 2023 - TechInsights",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOMllRaks1QmN6cTN0VVRvUTBHNWZXbmR5X3ZkOUJsSndUdk9jdzJoUVgwMHJNdGVtbzd1NGJlV1lyZHFsT2ctTS14cGNhUkZDRDVzalE5Zl9pd2gxeHQ5a2JGY1p1UzVIdUsyNG9rcDBuWWZOb3BPNFVOLWdzbnVPTEY0QlY2Ym5yVms1R28xQl9GZw?oc=5\" target=\"_blank\">10 BEST Semiconductor Equipme",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMllRaks1QmN6cTN0VVRvUTBHNWZXbmR5X3ZkOUJsSndUdk9jdzJoUVgwMHJNdGVtbzd1NGJlV1lyZHFsT2ctTS14cGNhUkZDRDVzalE5Zl9pd2gxeHQ5a2JGY1p1UzVIdUsyNG9rcDBuWWZOb3BPNFVOLWdzbnVPTEY0QlY2Ym5yVms1R28xQl9GZw?oc=5",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "반도체소재부품장비",
+        "title": "China semiconductor materials and equipment stocks rally over 4% on Huawei memory news - Crypto Briefing",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBDaXhrSVBSbFpfWW1XaU9ha21LQ3g5X2xjVTMzSXhmRWpobW9yTWE0U3o5TkUxX2FoUmp0TDBKRHVSRmRCSGhEU2lzOE02d2ZLbDRNZEhHXzN0bnloeU9hME1QRkJmaE4ydzRqUXpoYmc3M3NBNy1xOTU4bw?oc=5\" target=\"_blank\">China semiconductor materials and equipment stocks rally over",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDaXhrSVBSbFpfWW1XaU9ha21LQ3g5X2xjVTMzSXhmRWpobW9yTWE0U3o5TkUxX2FoUmp0TDBKRHVSRmRCSGhEU2lzOE02d2ZLbDRNZEhHXzN0bnloeU9hME1QRkJmaE4ydzRqUXpoYmc3M3NBNy1xOTU4bw?oc=5",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "반도체소재부품장비",
+        "title": "The Best Semiconductor Equipment Stock Is… - Nanalyze",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPUEF4WE80OThfczkzdlpyZHBFMWgxV0dhcFpZTzVESVdxeUpEZkZoTngyNkRya2ZtbVREbWdWZVBpbUxMN3lKYWluQnluTjhXS01KN2RHSUJSMUZsUTMwbHlFcTlBWmw5cElmRlRZZ284UWdMQVBBMFFQVVpUR2VxNA?oc=5\" target=\"_blank\">The Best Semiconductor Equipment Stock Is…</a>&nbsp;&",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUEF4WE80OThfczkzdlpyZHBFMWgxV0dhcFpZTzVESVdxeUpEZkZoTngyNkRya2ZtbVREbWdWZVBpbUxMN3lKYWluQnluTjhXS01KN2RHSUJSMUZsUTMwbHlFcTlBWmw5cElmRlRZZ284UWdMQVBBMFFQVVpUR2VxNA?oc=5",
+        "published": "2026-11-27"
+      }
+    ],
+    "디스플레이소재": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "삼성전자·LG디스플레이 공급망 주목…플렉서블 디스플레이주 '휘파람'",
+        "summary": "OLED 소재와 투명 필름, 기능성 고분자 소재 등은 플렉서블 디스플레이의 성능과 내구성을 좌우하는 핵심 요소다. 특히 접히는 화면의 반복적인 굴곡에도 품질을 유지할 수 있는 소재 기술 확보가 경쟁력으로 꼽힌다.... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509655",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "자화전자·나무가·비에이치까지…갤럭시 부품주에 무슨 강력한 호재 있...",
+        "summary": "OLED 소재와 디스플레이 관련 부품, 기능성 필름 등은 스마트폰 화면의 성능 개선과 폴더블 제품의 내구성 강화에 필요한 분야다. 제이앤티씨와 도우인시스 역시 강화유리와 커버윈도 등 디스플레이 관련 부품 사업을... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509624",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "폴더블만 성장…주름 잡기 나선 삼성·화웨이·애플, 승부처는 '힌지'",
+        "summary": "삼성전자는 소재와 두께로 맞선다. 올해 선보인 갤럭시 Z 폴드8에는 OLED 패널 아래 플라스틱 필름을 티타늄 합금 필름으로 바꾼 '플렉스 티타늄 디스플레이'를 적용해 내구성을 높이고 주름을 개선했다. 삼성전자는 부품... ",
+        "link": "https://www.g-enews.com/view.php?ud=20261130145259391227fa31d75c_1",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "삼성 첫 휴머노이드 내년 공개… 휴대폰 메카 구미, 로봇 거점 거듭난다",
+        "summary": "삼성이 내년 1월 첫 자체 개발 휴머노이드 로봇을 공개한다는 소식에 구미 소재 KH바텍의 주가가 상한가를... 유기발광다이오드(OLED) 패널을 적용해 눈과 입 등 표정을 구현할 계획이다. 기본형 'HR(Human Reference)'과... ",
+        "link": "https://n.news.naver.com/mnews/article/088/0001043084?sid=101",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "아이폰 AI 기능 고도화에 부품주 들썩…비에이치·덕우전자 수혜 가능성...",
+        "summary": "도금·표면처리 소재를 공급한다. 영풍 역시 전자부품 및 기판 관련 사업과 연결되는 종목으로 분류된다. 디스플레이 부문에서는 덕산네오룩스와 LX세미콘, LG디스플레이가 관련주로 꼽힌다. 덕산네오룩스는 OLED... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509488",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "천안시, 정부 소부장 공모 잇단 선정…2832억 투자 유치",
+        "summary": "소재·부품·장비(소부장) 기업의 국내 생산시설 확대와 공급망 안정화를 위한 이 사업에는 앞서 1차... 한편, 천안시는 반도체 후공정 소부장 특화단지와 디스플레이 특화단지, 천안아산 강소연구개발특구 등을... ",
+        "link": "http://www.sisanews24.co.kr/20013",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&amp;G, 예선테...",
+        "summary": "한국첨단소재, 퀀텀레일, 좋은사람들이 상한가에 이름을 올리고 장을 마감한 가운데 투자자들의 관심이... LG디스플레이, SK증권, LG유플러스, 한온시스템, 한화솔루션, 광전자, 대한항공, 한화생명, 카카오뱅크... ",
+        "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196509",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "진천군, 초평면 금곡지구 경제자유구역 조성 본격 시동",
+        "summary": "차세대 디스플레이·반도체와 바이오의약·소재, 첨단 배터리 등을 중부권 주력... 반도체 소재·부품·장비와 후공정 등 충북 첨단산업과 연관성이 높은 분야를... ",
+        "link": "http://www.breaknews.com/1255357",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "&quot;K반도체, 생존 골든타임 1~3년 남아&quot;…中 기술 발전에 위기감",
+        "summary": "패키징, 소재·부품·장비(소부장) 생태계를 진단했다. 이날 발표자들이 공통으로 지목한 위협 요인은 중국... 자국 정부의 전폭적인 지원을 바탕으로 한 중국 기업들의 저가 물량 공세에 한국 디스플레이 업계는... ",
+        "link": "https://www.econovill.com/news/articleView.html?idxno=758880",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "OLED 투자 기대에 디스플레이주 들썩…비아트론 프로이청 서울바이오시스 '훨훨' - 핀포인트뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFAwUW1BNHY2aUVfRkE1d3Jxekx1aVdnbTljdXVkczFwNzB1ZHZFQ1V5MGlLZnFhX3FrMWxlY014RXE4dVpPY1c3ekcxc3JEQVM1NUtseEpaVHVXNmtvVEJod1diOUlqV0FtbVRGaUdVTDcwYWk1LUt30gF3QVVfeXFMUDBRbUE0djZpRV9GQTV3cnF6THVpV2dtOWN1dWRzMXA3MHVkdkVDVXkwaUtmcWFfcWsxbGVjTXhFcT",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwUW1BNHY2aUVfRkE1d3Jxekx1aVdnbTljdXVkczFwNzB1ZHZFQ1V5MGlLZnFhX3FrMWxlY014RXE4dVpPY1c3ekcxc3JEQVM1NUtseEpaVHVXNmtvVEJod1diOUlqV0FtbVRGaUdVTDcwYWk1LUt30gF3QVVfeXFMUDBRbUE0djZpRV9GQTV3cnF6THVpV2dtOWN1dWRzMXA3MHVkdkVDVXkwaUtmcWFfcWsxbGVjTXhFcTh1Wk9jVzd6RzFzckRBUzU1S2x4SlpUdVc2a29UQmh3V2I5SWpXQW1tVEZpR1VMNzBhaTUtS3c?oc=5",
+        "published": "2026-11-29"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "AP시스템, 베트남 박닌 공장 가동…OLED 후공정 대응 - 디일렉",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQTRScjdSMkItS0lTRkNYSWdHUzJCZFkxemZXSWt0bGxuYk5yVDlkWkpka3JicEM2a01yYVFGa21BX1VDbU1RVkFibUdrWFhMLVNmbl9GcjdXUFN0YnlxZWExNXJMZw?oc=5\" target=\"_blank\">AP시스템, 베트남 박닌 공장 가동…OLED 후공정 대응</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디일렉</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQTRScjdSMkItS0lTRkNYSWdHUzJCZFkxemZXSWt0bGxuYk5yVDlkWkpka3JicEM2a01yYVFGa21BX1VDbU1RVkFibUdrWFhMLVNmbl9GcjdXUFN0YnlxZWExNXJMZw?oc=5",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "삼성디스플레이, OLED 넘어 마이크로 LED로…오스람 최대주주 오른다 : 네이버 블로그 - Naver Blog",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXplNE1Nd05ubnZJeVBUOXo0ZmtPNC1uU1NDTUt1dzRrUUNxaVJHWmhMaWxnd1BYZGExRlFXRkpzcXNmQWZ5R05DMmEwRU1JbVJnN1c3ZWJkZF92bHNMc2Fld3VvUGs4VDk0eDV3czREQlp5bGFhVGVybWRDN2FqSXg2dVNiNWlrNWlmXy1kMA?oc=5\" target=\"_blank\">삼성디스플레이, OLED 넘어 마이크로 LED로…오스람 최대",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXplNE1Nd05ubnZJeVBUOXo0ZmtPNC1uU1NDTUt1dzRrUUNxaVJHWmhMaWxnd1BYZGExRlFXRkpzcXNmQWZ5R05DMmEwRU1JbVJnN1c3ZWJkZF92bHNMc2Fld3VvUGs4VDk0eDV3czREQlp5bGFhVGVybWRDN2FqSXg2dVNiNWlrNWlmXy1kMA?oc=5",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "디스플레이소재",
+        "title": "IMM PE, 코오롱인더 소재 사업 2500억원에 품는다… 내달 초 SPA 체결 - Chosunbiz",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3Uya3FMX1JJNXBrQUE0OGhidEZFeUZYRTBUclJERFg5Um44U0tJUDRRbnBrelk5aTRuV1JWTHlJaXV5dlJ5akxrVjh2NW5UMFpaNTFnZWdZZkRlRDU1bU1zZkg1ZS1IQUhYamI3SHdfTURJYnVnd0VQblFIc3R2QXBCTFhRQzjSAZsBQVVfeXFMT2dtLXBDMS0zMnAwNmIwSlBSR0ZxSDdfV3IzWVZhNUU3VUM5ZUhBOU",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3Uya3FMX1JJNXBrQUE0OGhidEZFeUZYRTBUclJERFg5Um44U0tJUDRRbnBrelk5aTRuV1JWTHlJaXV5dlJ5akxrVjh2NW5UMFpaNTFnZWdZZkRlRDU1bU1zZkg1ZS1IQUhYamI3SHdfTURJYnVnd0VQblFIc3R2QXBCTFhRQzjSAZsBQVVfeXFMT2dtLXBDMS0zMnAwNmIwSlBSR0ZxSDdfV3IzWVZhNUU3VUM5ZUhBOUFsUjFwSERHekFwWHEwWjRTR21LOEF2NTdfVFAyUUM2Mjl0azM2a2NsVk9GcGVsVDJTUHpmQXBNeDd3OWFDUndRZVNreFlOc1RKc1lfcmJicG1zbjRES2gwU0RxQ0ZOOVc2S00tZDJLbDNiRGc?oc=5",
+        "published": "2026-11-27"
+      }
+    ],
+    "배터리이차전지": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "금리 내려가면 바이오·이차전지 뜬다… 삼성바이오로직스·LG엔솔 주목",
+        "summary": "소재 분야에서는 에코프로비엠과 포스코퓨처엠 등이 배터리 생산량과 양극재·음극재 출하량 회복 여부에 따라 실적 개선 기대를 받을 수 있다. 다만 이들 업종도 금리 하락만으로 상승을 보장받는 것은 아니다. 제약... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509404",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "[중국 특징주] 창안자동차, 전고체 배터리 개발 속도…1회 충전 1500㎞ 주...",
+        "summary": "공융 에피택셜 삼원계 양극재와 석류석 구조의 입자형 실리콘 음극재를 적용하고, 이온 전달이 빠르고 불연성을 갖춘 고체 전해질을 결합했다. 고압밀 일체형 복합 전극 설계를 통해 안정성이 높은 계면을... ",
+        "link": "https://www.newspim.com/news/view/20261130000005",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "LG에너지솔루션, 46시리즈 수주잔고 440GWh 넘어⋯BMW·리비안 북미 공급...",
+        "summary": "하이니켈 NCMA 양극재와 실리콘계 음극재를 활용해 셀의 에너지 저장 능력을 높이고, 탭리스(Tabless) 구조로 전류 이동 과정에서 발생하는 저항과 발열을 줄이는 방식이다. LG에너지솔루션에 따르면 46시리즈는 기존... ",
+        "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602540",
+        "published": "2026-11-29"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "중국 전기차의 유럽 현지 생산 확대… 포스코퓨처엠·엔켐 수혜 가능성",
+        "summary": "글로벌 전기차 판매가 늘어나면 배터리 셀과 양극재, 음극재, 분리막, 전해액 등 핵심 소재 수요도 확대되기 때문이다. 다만 중국 업체들이 배터리 공급망에서도 강력한 경쟁력을 확보하고 있어 시장 성장률이 국내... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508968",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "[국회와 경제] 외국자본 우회 인수도 안보심의···첨단기술 기업 M&amp;A 셈...",
+        "summary": "반도체는 웨이퍼 가공부터 증착·식각·검사·패키징까지 공정이 잘게 나뉘어 있고, 배터리는 양극재·음극재·전해액·분리막 같은 소재 기술이 성능과 원가를 좌우한다. 규모는 작아도 특정 공정에서 경쟁력을 가진... ",
+        "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749434",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "중국산 전기차 무섭게 팔리더니…정부가 던진 '반격 카드'",
+        "summary": "지원 대상은 반도체, 2차전지, 태양광, 풍력, 핵심 소재, 인공지능(AI) 로봇 부품 등 6개 분야에 한정됐다.... 전고체·소듐이온 등 차세대 배터리 개발이 대표적이다. 국내 배터리 업체가 이들 제품을 국내에서 생산하면... ",
+        "link": "https://n.news.naver.com/mnews/article/015/0005360126?sid=101",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "中 혁신기술에 달라진 입지…갈길 잃은 K배터리, 전략 재편 시급",
+        "summary": "반고체 배터리는 가격과 성능 측면에서 경쟁력을 확보할 경우 전고체 배터리의 상용화 필요성 자체를 낮출... ESS 수요 확대와 중국산 배터리·소재에 대한 규제가 맞물리면서 국내 기업에 새로운 사업 기회가 열릴 수... ",
+        "link": "https://www.econovill.com/news/articleView.html?idxno=758945",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "비싼 전고체 배터리, 로봇서 돌파구 찾는 中",
+        "summary": "엔파워는 에너지밀도 400Wh/kg 이상의 10Ah급 전고체 배터리 셀도 공개했다. 산업용 로봇 기업 톈촹로봇과는 특수작업용 로봇 배터리 솔루션을 공동 개발하고, 소재업체 쿤룬신차이와는 핵심 소재 분야에서 협력하기로... ",
+        "link": "https://www.newscj.com/news/articleView.html?idxno=3453408",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "삼성SDI부터 이수스페셜티케미컬까지…전고체 배터리주 다시 펄펄 끓네",
+        "summary": "전기차의 화재 안전성과 에너지 밀도를 동시에 개선할 수 있는 전고체 배터리의 기술 개발과 상용화 기대감이 이어지면서 소재·부품·장비 및 배터리 제조 기업으로 매수세가 확산하는 모습이다. 한국거래소에 따르면... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509565",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "中 배터리 업계, 전고체 첫 무대로 '로봇' 낙점…상용화 시동",
+        "summary": "톈촹로봇과는 특수작업 로봇에 적합한 배터리 솔루션을 공동 개발하고, 쿤룬신차이와는 배터리 핵심 소재 분야에서 협력한다. 중국 주요 배터리 업체들도 로봇을 전고체 기술의 시험 무대로 활용하고 있다.... ",
+        "link": "https://n.news.naver.com/mnews/article/030/0003491226?sid=105",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "[배터리 안전노트 ⑦] 화재 전 배터리가 보내는 5가지 신호",
+        "summary": "분리막 손상이나 케이스 균열, 전해질 분해가 진행되고 있을 가능성이 있고, 상황에 따라 HF와 같은 유해가스가 함께 발생할 수도 있다. 배터리 주변에서 평소와 다른 냄새가 느껴진다면 우선 충전을 중단하고 충분히... ",
+        "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=90433",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "범용 화학은 부진한데 첨단소재는 강세…화학주 옥석 가리기 본격화",
+        "summary": "나노신소재는 배터리 소재 공정에 활용되는 기술 경쟁력이 부각됐으며, 켐트로스는 전해질 첨가제 등 정밀화학 소재 사업의 성장 가능성이 주목받았다. 분리막과 소재 가공 분야의 SKC, 이닉스도 매수세가 유입됐다.... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509291",
+        "published": "2026-11-29"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "더코디·엔켐 폭등쇼…이차전지에서 전력부품까지 매수 온기 확산",
+        "summary": "배터리 원가 경쟁력과 직결되는 양극재·전해질·전구체 분야에서 업황 회복 기대가 반영된 것으로... 더블유씨피와 SK아이이테크놀로지는 분리막 시장의 업황 회복 기대를 반영했고, LG에너지솔루션은 배터리 셀 업체에... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509290",
+        "published": "2026-11-29"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "전기차 넘어 ESS 수요 확대 기대…포스코퓨처엠·LG화학 관련주 '펄펄 끓...",
+        "summary": "양극재·음극재·전해질·분리막 등 핵심 소재 기업을 비롯해 동박과 알루미늄, 배터리 케이스 및 안전장치 관련 기업까지 폭넓게 오름세를 보이고 있다. 배터리 성능과 안전성, 원가 경쟁력을 좌우하는 소재·부품 기술의... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508888",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "포스코퓨처엠 | LFP 양극재 생산라인 전환, 2027년 출하 증가가 이익으로 이어질 조건 - 네이버 프리미엄콘텐츠",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFVpTVdRampyQWJpdXJYTXVJbXZmUUhzQjF4eWN3VmpRTDJoWEVTMi0tYmVFM0F5YVFpUXlJOGFQUl9BNWNzQWN4V0YtU3dfbWlReUloNEFBZGozN3d4RjloWWJkaGcybWhFcHBWc2FmYUZVbDZIRHFPUzdvakdHRzBZLU9KVlJX?oc=5\" target=\"_blank\">포스코퓨처엠 | LFP 양극재 생산라인 전환, 2027년 출하 증가가 이익으로",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFVpTVdRampyQWJpdXJYTXVJbXZmUUhzQjF4eWN3VmpRTDJoWEVTMi0tYmVFM0F5YVFpUXlJOGFQUl9BNWNzQWN4V0YtU3dfbWlReUloNEFBZGozN3d4RjloWWJkaGcybWhFcHBWc2FmYUZVbDZIRHFPUzdvakdHRzBZLU9KVlJX?oc=5",
+        "published": "2026-11-24"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "포스코퓨처엠, 공급 계약·협력 확대…중장기 성장 기반 다졌다 - 뉴스1",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GeF9ybGNzcFIzT2g4Qks2QU5CUnI4dWhPZXpEci1ITHZTSEhXbFpQSjZPaVZUMFBNR2oyUjlVaDhHVE9rdXNRS1NHWUFtSlpxcmlNcTVLdXdyanlRRV9Yd19PMDc?oc=5\" target=\"_blank\">포스코퓨처엠, 공급 계약·협력 확대…중장기 성장 기반 다졌다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GeF9ybGNzcFIzT2g4Qks2QU5CUnI4dWhPZXpEci1ITHZTSEhXbFpQSjZPaVZUMFBNR2oyUjlVaDhHVE9rdXNRS1NHWUFtSlpxcmlNcTVLdXdyanlRRV9Yd19PMDc?oc=5",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "실라, 파나소닉과 '실리콘 음극재' 최대 10억 달러 공급 계약 - CNews",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9NdFdoNnVxYndIQWRvcDFjUnRPVXd6UE9tcWtyUFpTQ241TmZnbDUwMnhDMGgxSGtQZmNTNjQwREJnTGRlZVRHTzhlaXpjWUdmMktZQnVCdGNzTWlRTTY3UEdMYmJWbUVRbWlMZlBINjFoc1VKcWw0?oc=5\" target=\"_blank\">실라, 파나소닉과 '실리콘 음극재' 최대 10억 달러 공급 계약</a>&nbsp;&nbsp;<font color=\"#6f",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NdFdoNnVxYndIQWRvcDFjUnRPVXd6UE9tcWtyUFpTQ241TmZnbDUwMnhDMGgxSGtQZmNTNjQwREJnTGRlZVRHTzhlaXpjWUdmMktZQnVCdGNzTWlRTTY3UEdMYmJWbUVRbWlMZlBINjFoc1VKcWw0?oc=5",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "배터리이차전지",
+        "title": "전기차·ESS·IT 수요 폭풍 몰려온다…대성하이텍·엔켐 급등에 삼아알미늄·상신이디피·SFA넥셀 '질주' - 핀포인트뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBqWF91b1AtLVlZVGR5ZXQwZ1dsR1FXRDJzZ0cxZHdQN2RKQnlrZ2xrdHdoai1lNU9iOEQ1T3dxY05DVXI4aERFQ2Z2S2dXY05RWnVuWGVYQ29PdzdvTEM5eUVxWmlxbmNwYkhjWjMtclMtM19NaGFN0gF3QVVfeXFMUGpYX3VvUC0tWVlUZHlldDBnV2xHUVdEMnNnRzFkd1A3ZEpCeWtnbGt0d2hqLWU1T2I4RDVPd3FjTk",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqWF91b1AtLVlZVGR5ZXQwZ1dsR1FXRDJzZ0cxZHdQN2RKQnlrZ2xrdHdoai1lNU9iOEQ1T3dxY05DVXI4aERFQ2Z2S2dXY05RWnVuWGVYQ29PdzdvTEM5eUVxWmlxbmNwYkhjWjMtclMtM19NaGFN0gF3QVVfeXFMUGpYX3VvUC0tWVlUZHlldDBnV2xHUVdEMnNnRzFkd1A3ZEpCeWtnbGt0d2hqLWU1T2I4RDVPd3FjTkNVcjhoREVDZnZLZ1djTlFadW5YZVhDb093N29MQzl5RXFaaXFuY3BiSGNaMy1yUy0zX01oYU0?oc=5",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "배터리이차전지",
+        "title": "BRUM - Battery Research at Umeå University - Umeå universitet",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzgxbkszX2o4aUxGLXpCeENNWWJXSXZVUEF1SzRJVTFfWWRRQ2FFRGtUWURCb0VRVkk2cmhWUE5XS2c1SjFpd21oUEM0YmZyVlRUZGdjMWs1eDZLRUd1dGZVU3dkcExvZHJ6SmxNTjB5YzVHb0R3NGJDaktFR043QmNjR0NGODRz?oc=5\" target=\"_blank\">BRUM - Battery Research at Umeå University<",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzgxbkszX2o4aUxGLXpCeENNWWJXSXZVUEF1SzRJVTFfWWRRQ2FFRGtUWURCb0VRVkk2cmhWUE5XS2c1SjFpd21oUEM0YmZyVlRUZGdjMWs1eDZLRUd1dGZVU3dkcExvZHJ6SmxNTjB5YzVHb0R3NGJDaktFR043QmNjR0NGODRz?oc=5",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "배터리이차전지",
+        "title": "Quantum Sundays |93⟩ Designing Matter from the Electron Up — How Quantum Simulation Will Rewire… - Medium",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWk1UUTZ0anI4b0xoTnhXeDkzTl9CRk5Kc2doYzQ3VzlkUVBjd2Q0amxaYnAtU1lnVEt0YVQ5MndTbWhJZHpiMDZ6cHltMTFwb21mclg4bXdtUVZGajV6amxsdnE2STQySGIwb1U5NXI0Z3M5a2JsR3RCTTBrTlJyV3ZOc3d0U1gyM051b1ViMHFvdDhSc1J3NVg3TVowcFBDVEFidEIwbEhPbVoxNDNaaTVFR0ljY3E5aG",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWk1UUTZ0anI4b0xoTnhXeDkzTl9CRk5Kc2doYzQ3VzlkUVBjd2Q0amxaYnAtU1lnVEt0YVQ5MndTbWhJZHpiMDZ6cHltMTFwb21mclg4bXdtUVZGajV6amxsdnE2STQySGIwb1U5NXI0Z3M5a2JsR3RCTTBrTlJyV3ZOc3d0U1gyM051b1ViMHFvdDhSc1J3NVg3TVowcFBDVEFidEIwbEhPbVoxNDNaaTVFR0ljY3E5aGJTV25jVjExa3V5YVZZSXBYT0FmelFMblE?oc=5",
+        "published": "2026-11-29"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "배터리이차전지",
+        "title": "Solid State Battery Silicon Carbon Negative Electrode Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMlk4QmpJd2VEQU40WG5rRTMyZXplMDRrbVR3Z0FSa1p1Mll1ekNpTE1ZajF0UHNXUmZhclJiQlgyTGZBR09NbDUxU0xCb2daSllleGQ2YTNyd19GMjdVcHptV3pLUl9tMkowal9yVGVOYXh3U3RFM2RSTlo3czUxYi1VM3BoaXlzSE05dHZjYlFSVXNKS3Fvb1hDLUo4dGdYOFNBQ2wtUmxNYU1hd3JUbmcwOFR6U19VOF",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMlk4QmpJd2VEQU40WG5rRTMyZXplMDRrbVR3Z0FSa1p1Mll1ekNpTE1ZajF0UHNXUmZhclJiQlgyTGZBR09NbDUxU0xCb2daSllleGQ2YTNyd19GMjdVcHptV3pLUl9tMkowal9yVGVOYXh3U3RFM2RSTlo3czUxYi1VM3BoaXlzSE05dHZjYlFSVXNKS3Fvb1hDLUo4dGdYOFNBQ2wtUmxNYU1hd3JUbmcwOFR6U19VOFA0VXdySTVjZ0FXWEVpZmJjQ2dGMXFaUnIyaFNubw?oc=5",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "배터리이차전지",
+        "title": "Global Lithium-Ion Battery Market Set for Strong Growth, Reaching USD 368.3 Billion by 2031: Wissen Research - PR Newswire UK",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYnZKY3N3R1FxUkxUR1V6U2Zrb19GVXlzWDkxUjFyWVF6REdLYVRILUVHdHNGNUxRX2tlT3hYNG1xYXBiMW9SRXpmWEN5YW5ZNTR1R29uZ0J4bll6N2ZESGplN3huSC1sY2RjZTc5ZVU0UElUQUJrQnZGLW5KRUE2UDZISW83LTJDWVQ1VElHaVNsS0t3eUhYX0NnVGdXOFQtWHl3dnRJcnRvN0RsY1h1UWs4bHJacFhEQj",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYnZKY3N3R1FxUkxUR1V6U2Zrb19GVXlzWDkxUjFyWVF6REdLYVRILUVHdHNGNUxRX2tlT3hYNG1xYXBiMW9SRXpmWEN5YW5ZNTR1R29uZ0J4bll6N2ZESGplN3huSC1sY2RjZTc5ZVU0UElUQUJrQnZGLW5KRUE2UDZISW83LTJDWVQ1VElHaVNsS0t3eUhYX0NnVGdXOFQtWHl3dnRJcnRvN0RsY1h1UWs4bHJacFhEQjRRNENJSVhwX3Y3a3dPYzk3eEJld2FfNEdqTmR0a1puaGJQQjFDNklaeEs5T2k4ek5qTHpKNGd1VVh0YXA0?oc=5",
+        "published": "2026-11-27"
+      }
+    ],
+    "희토류핵심광물": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "대구연구개발특구 출범 15년, '병목 장악' 앞세워 기업 정착 이끌다",
+        "summary": "셋째는 글로벌 공급망 진입과 현장 실증의 연결이다. 대구특구는 미래모빌리티·ABB(AI·빅데이터·블록체인)·로봇·반도체에 바이오를 더한 'MARS+B' 5대 분야의 병목 품목 기업을 집중 육성하고 있다. 비중국산 희토류... ",
+        "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566939",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "신한투자증권 &quot;반도체 다음은 피지컬 AI&quot;…에스피지·로보티즈 수혜 기...",
+        "summary": "희토류 공급망과 관세, 수출 규제 등으로 미국 기업들이 중국에 대한 의존도를 낮추려는 움직임을 보이고 있다. 한국은 반도체와 자동차, 이차전지, 조선 등 제조업 공급망을 보유하고 있어 실제 생산현장에서 검증된 AI... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509765",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "일, 중국에 ‘밑지는 장사’…올해 대중국 수입 250조원 넘을 듯",
+        "summary": "일본이 중국에 대폭 의존하고 있는 희토류 등 중요광물 수입은 크게 줄었다. 지난해 다카이치 사나에 일본... 위험도 커진다”며 “정부의 공급망 재편이나 국내 생산 체계에 대한 지원이 필수적”이라고 짚었다.",
+        "link": "https://n.news.naver.com/mnews/article/028/0002834648?sid=104",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "광물자원 부국 남아공, 전략자원 공급망 확대에 나서다",
+        "summary": "이 프로젝트는 기존 토륨 광산을 첨단산업용 희토류 공급기지로 재개발하면서 남아공이 글로벌 희토류 공급망에 참여할 수 있는 기반을 마련하고 있다는 점에서 의미가 있다. 2026년 10월 기준 정광 생산시설은... ",
+        "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245289",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "지질연 연구자들, 핵심광물 공급망 다룬 서적 출간...韓 자원 확보 전략...",
+        "summary": "박준혁 선임연구원은 전작 '핵심광물 공급망 전쟁'에 이어 이번 신간에서 리튬·희토류·갈륨·우라늄의 공급망을 살펴보고, 각 광물의 공급이 어느 단계에서 차질을 빚을 수 있는지 분석했다. 특히 여러 국가에서 광석을... ",
+        "link": "https://n.news.naver.com/mnews/article/030/0003491519?sid=105",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "[자원안보의 심장부]④ 전구체부터 동박·니켈까지…고려아연, 자회사와...",
+        "summary": "고려아연은 제련 기술과 자원 회수 역량을 바탕으로 글로벌 핵심광물 공급망에서 입지를 넓히고 있다.... 동박은 구리를 얇게 펴 만든 막으로, 리튬이온배터리에서 음극집전체 역할을 한다. 음극 활물질인 흑연 등을... ",
+        "link": "https://www.asiatime.co.kr/article/20261130500271",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "페로타임즈 손바닥뉴스 11월30일(월)",
+        "summary": "2033년 리튬 글로벌 5위권 도약…전략자원 사업 확대= [핫이슈] 현대제철 전력·연료비 2조 육박 '최대... [이슈리포트] 핵심광물 공급망 재편…채굴 정제 소재 전 주기 대응 타타스틸, APL아폴로 경영권 인수…강관... ",
+        "link": "http://www.ferrotimes.com/news/articleView.html?idxno=51760",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "[속보] 탄자니아 흑연에 아프리카 자본 7000만달러 출자",
+        "summary": "핵심 투자자 참여 라이언헤드는 2026년 11월 25일 ACM 출범을 공식 발표했다. 아프리카 전역의 전략광물... 흑연은 리튬이온 배터리 음극재의 핵심 원료다. 비구속 단계, 그리고 4000만달러 공백…금융종결 기한 연장 추진... ",
+        "link": "https://www.the-today.com/news/articleView.html?idxno=94270",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "[핫이슈] 日 대중 수입 첫 30조엔…원료 막히고 부품 밀려든다",
+        "summary": "다만 그 흑자는 사실상 반도체 한 품목에 기댄 구조이고, 리튬·흑연·희토류 등 핵심광물은 대부분 수입이며 상당수가 중국 의존도 50%를 넘는다. 정부도 움직이고 있다. 2026년 2월 희토류 17종 전체를 핵심광물로... ",
+        "link": "https://www.the-today.com/news/articleView.html?idxno=94264",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "콩고 코발트 수출 중단으로 양극재 업계 비상, 엘앤에프 대표 허제홍 LS...",
+        "summary": "엘앤에프 관계자는 비즈니스포스트와 통화에서 &quot;회사는 코발트 사용량을 크게 줄인 울트라 하이니켈(니켈 함량 95%) 양극재와 LFP 양극재를 통해 코발트 의존도를 낮추고 있다&quot;며 &quot;원료 수급 불안정성에 대비해... ",
+        "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453272",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "LG엔솔, 600GW 수주 앞세웠지만···美 수율·순손실 '현실의 벽'",
+        "summary": "다만 사측의 구상이 실제 수익성 개선과 재무 건전성 회복으로 이어지기까지는 공정 전환과 수급 변동 등 해결해야 할 과제가 적지 않다. 전기차 수요 둔화로 가동률이 떨어진 기존 NCM(니켈·코발트·망간) 기반... ",
+        "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721929",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "콩고 '수출 중단' 예고에 양극재 원료 코발트 30%↑…K-배터리 촉각",
+        "summary": "단기적인 영향은 제한적이지만 중장기적으로 수출 통제가 길어질 경우 공급 공백을 메우기 어려워 수급... 양극재에서 값비싼 니켈과 코발트 비중을 낮추고 망간을 늘려 원가를 낮추는 방식이다. LFP 배터리와 비슷한... ",
+        "link": "https://n.news.naver.com/mnews/article/421/0009316586?sid=101",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "[BOOKS] AI·전기차 시대의 새로운 권력… 미래 산업 운명 쥔 핵심광물",
+        "summary": "황산 수급이 불안해졌다. 일부 니켈 가공 업체는 실제로 생산량을 줄였다. 광산에는 여전히 광석이 묻혀... 코발트는 채굴이 콩고민주공화국에, 정련은 중국에 집중돼 있다. 반도체 등에 쓰이는 갈륨과 게르마늄은 다른... ",
+        "link": "https://economychosun.com/site/data/html_dir/2026/11/23/2026112300041.html",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "LG에너지솔루션, ESS 다음은 '소금 배터리'…북미 고객 검증 추진",
+        "summary": "나트륨은 소금의 주요 구성 성분으로 지구상에 풍부하게 존재해 원재료 수급이 상대적으로 안정적이다. 배터리 업계가 소듐이온에 주목하는 가장 큰 이유는 원가 경쟁력이다. 그동안 업체들은 니켈과 코발트 등 고가... ",
+        "link": "https://www.newsway.co.kr/news/view?ud=2026112714403532530",
+        "published": "2026-11-29"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "BMW·라인메탈 손잡고 희토류 공동구매…독일, 핵심광물 확보 전담회사 만든다 - 임팩트온",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE4teWpOUEpJYUJKSmNqaXNncmZBLV9Ib2trRzRxZ0xPRVJBMlFkTVJiajBqaXU4MkQyb2o3ZU9qYnhicVZ4SlBaMFI4R2FMWVBudmQyVTh4blJrWk50dS1BaTFySGR2TVFfWlE?oc=5\" target=\"_blank\">BMW·라인메탈 손잡고 희토류 공동구매…독일, 핵심광물 확보 전담회사 만든다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">임팩트온",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4teWpOUEpJYUJKSmNqaXNncmZBLV9Ib2trRzRxZ0xPRVJBMlFkTVJiajBqaXU4MkQyb2o3ZU9qYnhicVZ4SlBaMFI4R2FMWVBudmQyVTh4blJrWk50dS1BaTFySGR2TVFfWlE?oc=5",
+        "published": "2026-11-25"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "지질연, 자원안보 전략 및 핵심광물 공급망 다룬 전문서적 출간 - 충청뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1odjZQVVdiUmVVbVY5TE5MUTBua0RjVmY0YzhURkJoZDA4Ynp4UWxzeHRYbGlkb3BCTUtfanYzdGhIQnJ2R3FQcmZFQUUwS3hXYU9rTkdTWEZJZUJBdDUzX0RqdXl6R2dQUkFOdg?oc=5\" target=\"_blank\">지질연, 자원안보 전략 및 핵심광물 공급망 다룬 전문서적 출간</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">충청뉴스</fon",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1odjZQVVdiUmVVbVY5TE5MUTBua0RjVmY0YzhURkJoZDA4Ynp4UWxzeHRYbGlkb3BCTUtfanYzdGhIQnJ2R3FQcmZFQUUwS3hXYU9rTkdTWEZJZUJBdDUzX0RqdXl6R2dQUkFOdg?oc=5",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "BMW·라인메탈 등 獨 산업계, 희토류·핵심광물 '공동 구매' 회사 설립 MOU 체결 - 뉴스핌",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SalhXOHZyR3M5MTljRjNMMnlkVWp6ZW95UmFkQ1NMS3dkNU9FYXpiMlVBQ2VJenRyMFdNZ0F3dFpiZmRGYm1ONEZXbFFKdkxEUGRNUjYxLVphZ1NQ?oc=5\" target=\"_blank\">BMW·라인메탈 등 獨 산업계, 희토류·핵심광물 '공동 구매' 회사 설립 MOU 체결</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SalhXOHZyR3M5MTljRjNMMnlkVWp6ZW95UmFkQ1NMS3dkNU9FYXpiMlVBQ2VJenRyMFdNZ0F3dFpiZmRGYm1ONEZXbFFKdkxEUGRNUjYxLVphZ1NQ?oc=5",
+        "published": "2026-11-25"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "희토류핵심광물",
+        "title": "산업부, ‘통상법무정책’ 제12호 발간···철강 규제·희토류 공급망 심층 분석 - 서울파이낸스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE44U3EwX3A2ZzRoajAzM1k5MG1hVjE3U183QWdTSHF1WDhQb1lZTkVnaVJtN2xzd0JuTGpfTWFGM3NXVmNXM2k1OXN2NjJOd01SQ2tRU2JKWUJEMjE2eVZ0Wjh4WkphLUpzS0E?oc=5\" target=\"_blank\">산업부, ‘통상법무정책’ 제12호 발간···철강 규제·희토류 공급망 심층 분석</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울파",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44U3EwX3A2ZzRoajAzM1k5MG1hVjE3U183QWdTSHF1WDhQb1lZTkVnaVJtN2xzd0JuTGpfTWFGM3NXVmNXM2k1OXN2NjJOd01SQ2tRU2JKWUJEMjE2eVZ0Wjh4WkphLUpzS0E?oc=5",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "희토류핵심광물",
+        "title": "NATO Needs Joint Solution to Critical Minerals Threat - Center for European Policy Analysis (CEPA)",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0xLRGZka2JiaUpsYW0yX3lHRTFGQ0tiV0lTNmY0UWZZOHoybXF6M0kxVVpxT3RnZFZJZzA0YlFpUUVrb0ozYUZUaUM3QWpMa2VUY1FLNktvTVdhYjlSc1pLc1plTWRSQ2Y0TGlESUdiSk0wbldzbzJoVUJYbGdhX3hxNi0xUQ?oc=5\" target=\"_blank\">NATO Needs Joint Solution to Critical Mineral",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0xLRGZka2JiaUpsYW0yX3lHRTFGQ0tiV0lTNmY0UWZZOHoybXF6M0kxVVpxT3RnZFZJZzA0YlFpUUVrb0ozYUZUaUM3QWpMa2VUY1FLNktvTVdhYjlSc1pLc1plTWRSQ2Y0TGlESUdiSk0wbldzbzJoVUJYbGdhX3hxNi0xUQ?oc=5",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "희토류핵심광물",
+        "title": "Summary Report: Canada-South Korea Critical Mineral Supply Chain Co-operation - Asia Pacific Foundation of Canada",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGNrYVpOZ3hxU1M1enVTck1sajdmU2JGeFpxYjdyZW9nZlRpaEVqcTFUdGUxcDJXeXdMYlZuenZWbkpZMFdyZjlmUmdtb1ZVbjcxQ0Ryb3lpVTJ2ZmJrdDh1X1RTZ1hJMi13VlY3eHRzNms5Q05FTHRqd01wT3ZLeFpQV2NHRUNvd2FSdTluQWxLTWZmYjN4Mmt6ODJsRXdlR043Sw?oc=5\" target=\"_blank\">Summa",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGNrYVpOZ3hxU1M1enVTck1sajdmU2JGeFpxYjdyZW9nZlRpaEVqcTFUdGUxcDJXeXdMYlZuenZWbkpZMFdyZjlmUmdtb1ZVbjcxQ0Ryb3lpVTJ2ZmJrdDh1X1RTZ1hJMi13VlY3eHRzNms5Q05FTHRqd01wT3ZLeFpQV2NHRUNvd2FSdTluQWxLTWZmYjN4Mmt6ODJsRXdlR043Sw?oc=5",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "희토류핵심광물",
+        "title": "USA Rare Earth (USAR) Lands $1.6 Billion To Build A Domestic Rare Earth Chain - Yahoo Finance",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxORi1ER3V3cHhjUHMwaGVNbmNsT1BHU1NTeDdpYjdZcXdIZUJVdmJUaWhiTWlxZ2hDOU1WTTJGWWxmMk1sUl9xQVhwNkZXaTNObXk2VHkydGZ1clhZeDZ4UlNic3lCOHZJVHRZZHpYZUl3SkR5RU9qeWt6cmxFZldpMS15V3lGbW9YRmY0OE56RjJkcDFH?oc=5\" target=\"_blank\">USA Rare Earth (USAR) Lands",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORi1ER3V3cHhjUHMwaGVNbmNsT1BHU1NTeDdpYjdZcXdIZUJVdmJUaWhiTWlxZ2hDOU1WTTJGWWxmMk1sUl9xQVhwNkZXaTNObXk2VHkydGZ1clhZeDZ4UlNic3lCOHZJVHRZZHpYZUl3SkR5RU9qeWt6cmxFZldpMS15V3lGbW9YRmY0OE56RjJkcDFH?oc=5",
+        "published": "2026-11-25"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "희토류핵심광물",
+        "title": "Can Brazil put its rare earths to work? - fDi Intelligence",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxObERuRVg1SWthbzJ0WlFjV0JCNkhIWFllYnFUcHNfMTRqWkhLWFEzeTUyODFZc2djZ1RVb3d4bGF5c3V6YkRDMHJ3ckc5QXk5b2YtR0R3TU15cTNCQTJmSC01TDJpTzgxdmY3bDkyUlVyQlFUaEY2cHVZby1ZaHhUSFpn?oc=5\" target=\"_blank\">Can Brazil put its rare earths to work?</a>&nbsp;&n",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObERuRVg1SWthbzJ0WlFjV0JCNkhIWFllYnFUcHNfMTRqWkhLWFEzeTUyODFZc2djZ1RVb3d4bGF5c3V6YkRDMHJ3ckc5QXk5b2YtR0R3TU15cTNCQTJmSC01TDJpTzgxdmY3bDkyUlVyQlFUaEY2cHVZby1ZaHhUSFpn?oc=5",
+        "published": "2026-11-25"
+      }
+    ],
+    "글로벌규제": [
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "[기고] 수출 1조달러 시대, 섬유가 잇는 성장의 역사",
+        "summary": "우리 섬유패션산업은 밖으로는 중국·동남아와의 가격 경쟁에 직면해 있고, 안으로는 인력 고령화와 설비 노후화라는 숙제를 안고 있다. 여기에 주요 수출국의 순환경제 규제까지 강화되며 시장 진입의 문턱마저... ",
+        "link": "https://n.news.naver.com/mnews/article/015/0005360195?sid=110",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "엔비디아 AI칩 중국 유입 의혹 확산…기가바이트, 말레이시아 공급 경로...",
+        "summary": "말레이시아 소재 고객사에 판매된 제품이라고 설명했다. 기가바이트는 해당 서버가 중국으로 이동한 과정에... 대중국 기술 규제가 맞물리는 가운데 이번 사안이 관련 기업들의 공급망 관리 체계와 향후 수출 정책에... ",
+        "link": "https://www.jemin.com/news/articleView.html?idxno=849040",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "하나증권 &quot;글로벌 철강 가격 오르는데 국내는 하락…포스코홀딩스의 반...",
+        "summary": "미국과 유럽의 철강 가격이 수입 규제 강화와 내수 수요 회복에 힘입어 강세를 이어가고 있다. 하나증권... 중국의 철강 생산량과 수출 물량은 글로벌 공급 상황에 직접적인 영향을 미친다. 중국 내수 수요가 회복되고 유통... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509773",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "하나증권 &quot;낸드 가격 하락 우려에도 메모리 공급 부족 지속…삼성전자...",
+        "summary": "반도체 업종을 둘러싼 인공지능(AI) 투자 둔화 우려와 중국 수출 규제 강화, 낸드플래시 가격 하락 전망 등이... 반도체 소재·부품·장비 기업들도 주목할 만하다. AI 투자 확대에 따른 반도체 생산라인 증설과 공정... ",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509772",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "“싼값에 너도나도 썼는데” 줄줄이 ‘한국 이용 금지’ 선언…국내 기...",
+        "summary": "앤트로픽은 지난 12일 중국계 기업이 직·간접적으로 지배하는 법인의 경우 한국에 소재하더라도 AI 모델 이용을 제한한다는 방침을 명문화했다. 미국 정부도 지난 19일 대중 AI 반도체 수출 규제를 강화했다. 중국... ",
+        "link": "https://n.news.naver.com/mnews/article/016/0002730560?sid=105",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "엔비디아, 젠슨 황 美 의회 출석 앞두고 수출 감독 강화",
+        "summary": "엔비디아는 지난해 미국 고객에게 중국 수출이 통제되는 AI 반도체 구매권을 우선 부여하도록 의무화하는 제도가 포함된 법안 초안에 공개적으로 반대했다. 해당 법안은 백악관의 반대에 부딪히면서 결국 무산됐다. 또한... ",
+        "link": "https://n.news.naver.com/mnews/article/293/0000094052?sid=101",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "앤스로픽 CEO &quot;차세대 AI 개발 연기…정부에 개발 중단 권한 부여해야&quot;",
+        "summary": "아모데이 CEO는 미국의 첨단 기술에 대한 대중국 수출통제 강화에도 힘을 실었다. 그는 이날 에세이에서 ▲해외로 판매된 엔비디아 AI 반도체의 추적 강화 ▲중국이 구매할 수 있는 반도체 제조 장비에 대한 규제 강화... ",
+        "link": "https://n.news.naver.com/mnews/article/277/0005849890?sid=104",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "엔비디아, 수출통제·국가안보 감시 대폭 강화…CCO 직책 신설",
+        "summary": "이재헌 특파원 = 인공지능(AI) 반도체 선두 주자 엔비디아(NAS:NVDA)가 미국의 국가안보 보호와 수출통제 준수를 위해 전사적인 감시 조직과 보안 프로그램을 대폭 강화한다. 엔비디아는 30일(현지시간) 보도자료를 통해... ",
+        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447309",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "“美 수출 통제 강화에 반도체 펀더멘털 흔들려”",
+        "summary": "위징제 美 모닝스타 연구원 “메모리 반도체 기업의 펀더멘털(기초 체력)이 실제로 약해졌다.” 펀드... 위 연구원은 “당장 수요를 누르는 역풍은 미국의 수출 통제”라며 “신규 AI 인프라 계약 둔화와 데이터센터... ",
+        "link": "https://n.news.naver.com/mnews/article/023/0004012633?sid=101",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "네이버뉴스",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "美분석가들,&quot;조정 끝,주식 사라&quot;믿어도될까?…美증시는 상승",
+        "summary": "필라델피아 반도체 지수가 2.5% 상승하는 강세를 보였다. 이 날 뉴욕 시간 오전 10시 20분 기준 S&amp;P500 지수는 0.... 엔비디아는 의회 청문회와 관련해 이번 주에는 변동성이 커질 전망이다 엔비디아는 이 날 미국 수출 통제... ",
+        "link": "https://n.news.naver.com/mnews/article/015/0005360192?sid=101",
+        "published": "2026-12-01"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "중국은 어떻게 미국의 반도체 수출 규제를 계속 우회하는가 - https://www.pado.kr/",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUVHNaZDBaVldkeW1SbUVYWXAyVk9ZSTZQbUdqTlZ3NzJrTGhKQ1p1Z0Q1aXFmUFhsYjktODBfUmtzQ1hfdkxpX3NZZ1ZIc0p1aHVfcVJJSFYxcW8?oc=5\" target=\"_blank\">중국은 어떻게 미국의 반도체 수출 규제를 계속 우회하는가</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.pado.kr/</font>",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUVHNaZDBaVldkeW1SbUVYWXAyVk9ZSTZQbUdqTlZ3NzJrTGhKQ1p1Z0Q1aXFmUFhsYjktODBfUmtzQ1hfdkxpX3NZZ1ZIc0p1aHVfcVJJSFYxcW8?oc=5",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "미국의 첨단 반도체 원격접속 규제 신규 시행 - 법률신문",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE95RW5yZ1pxZFJ6T1lfRjBlb0dmWWRDeENDb2ZRZERMMTMwTzFWZkduaGQ5M29qekdhbkw0X3F6NXUtdk9jUHNHNzRwYjB3SU9KZDJOUnJhQVpWVHAtaXQwdVZMa0dNTDJJUWp1ZHZR0gFyQVVfeXFMT1ctT0F3ZDBZQVczS205ZUstVXBRa2RQcldCdUlYSVotSk5OWXV1MENTdC1HbFBSLVAteGNCM05QLUNGYjhPYkw2QV",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95RW5yZ1pxZFJ6T1lfRjBlb0dmWWRDeENDb2ZRZERMMTMwTzFWZkduaGQ5M29qekdhbkw0X3F6NXUtdk9jUHNHNzRwYjB3SU9KZDJOUnJhQVpWVHAtaXQwdVZMa0dNTDJJUWp1ZHZR0gFyQVVfeXFMT1ctT0F3ZDBZQVczS205ZUstVXBRa2RQcldCdUlYSVotSk5OWXV1MENTdC1HbFBSLVAteGNCM05QLUNGYjhPYkw2QVlxcTlNT2NjdlZwb1NmdS1NamlpNXpoR005OW9hSUpDLWhtZlBFX3hn?oc=5",
+        "published": "2026-11-30"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "엔비디아 스캔들이 드러낸 아시아 AI 투자 붐의 숨은 위험 - BBC",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZWnZFUk14ejNpdEJkQTNndTlna1JsY0VlQlgwaklyYnVvZ3pTUHBJYzFNU1lMd09EQ1lXUDVvSWZVU0NKUUlJSEM3NFN2QWQySDFaVVh2RWVRUGRJcko4VFMzZ9IBY0FVX3lxTE1ZWnZFUk14ejNpdEJkQTNndTlna1JsY0VlQlgwaklyYnVvZ3pTUHBJYzFNU1lMd09EQ1lXUDVvSWZVU0NKUUlJSEM3NFN2QWQySDFaVV",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZWnZFUk14ejNpdEJkQTNndTlna1JsY0VlQlgwaklyYnVvZ3pTUHBJYzFNU1lMd09EQ1lXUDVvSWZVU0NKUUlJSEM3NFN2QWQySDFaVVh2RWVRUGRJcko4VFMzZ9IBY0FVX3lxTE1ZWnZFUk14ejNpdEJkQTNndTlna1JsY0VlQlgwaklyYnVvZ3pTUHBJYzFNU1lMd09EQ1lXUDVvSWZVU0NKUUlJSEM3NFN2QWQySDFaVVh2RWVRUGRJcko4VFMzZw?oc=5",
+        "published": "2026-11-27"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "ko",
+        "topic": "글로벌규제",
+        "title": "美 AI 칩 수출 규제 여파...글로벌 금융사, 아시아 데이터센터 대출 제동 - M이코노미뉴스",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fSHhXdmNuZUlxQTRJMWFJRUdhakhXcTN0Tzl6OWxyaWVaYm1sWnpoa1owSGtSbUtSd05JOWFwaFRRM0lBS0NadW12SU5NUEVIX1Z5cDZDT0otMDBjZmhxQUtfa3hzUGc?oc=5\" target=\"_blank\">美 AI 칩 수출 규제 여파...글로벌 금융사, 아시아 데이터센터 대출 제동</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스<",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fSHhXdmNuZUlxQTRJMWFJRUdhakhXcTN0Tzl6OWxyaWVaYm1sWnpoa1owSGtSbUtSd05JOWFwaFRRM0lBS0NadW12SU5NUEVIX1Z5cDZDT0otMDBjZmhxQUtfa3hzUGc?oc=5",
+        "published": "2026-11-26"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "글로벌규제",
+        "title": "China approves 2-month suspension extension for select US export restrictions - South China Morning Post",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGJjU0RFbHBrM1lxR0JTVFdxR3Yza3RwUkZFdmp1c1JBc3NpTlFRdUFYTzJ3RXJKMVo1N040VE9FZTNPLXNHVU9uVW9ndnpWOGlUQ2FYOTQzOXpJMy05Z1cxRS1qVmZKcWtxRU9RY05lS3l1R2N4WmY0YlRzWnRRVW9MdlNZaDJKTHBnbzJnU2F0Y3lkTkdadVZxOFU4Wlg5ZC16MEV2aHZFN1hDaDZqRjczeUlYakMwWT",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGJjU0RFbHBrM1lxR0JTVFdxR3Yza3RwUkZFdmp1c1JBc3NpTlFRdUFYTzJ3RXJKMVo1N040VE9FZTNPLXNHVU9uVW9ndnpWOGlUQ2FYOTQzOXpJMy05Z1cxRS1qVmZKcWtxRU9RY05lS3l1R2N4WmY0YlRzWnRRVW9MdlNZaDJKTHBnbzJnU2F0Y3lkTkdadVZxOFU4Wlg5ZC16MEV2aHZFN1hDaDZqRjczeUlYakMwWTlqOGtPMNIBvwFBVV95cUxNZlJJWkx3Qm55NVVONEpMTkEzWE1iLTNaZmR2LUZEdXNSbG1KRDhJZy1jaDJERjlVTXZfNXVaTUZwYVM1MHdpZktSa0J6UE40ZnVualM0VjdHVE03YnhTZmFEeTY0UDUzcmp1cTNqcXlaSnRsX3dxd1JaZFJwbGdhLUxwOG9CVnVFSmVQSzJLWkJVVjVObTBabkF1Ry1DXy1LdGpsbm9jU2pwdFhPZGoybVlsS05xNXczdzBQVDV0SQ?oc=5",
+        "published": "2026-11-24"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "글로벌규제",
+        "title": "China extends pause in controls on critical mineral exports to US - Financial Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXh2WUNSYmVSZkJLcmJoenphclhBTmJiMGZfOHBXQmhkRXE4UklsLXNoS254QU96QWdDTHFBSkZCQUc2M1JRWF96N3p3a29ka2E5SzlpcDFEb0lLM3ZwVF9PTzJLcm9SOXRaQUhFTzZCR2xNQU9pNDNKSjBVVHoySHoxOG0?oc=5\" target=\"_blank\">China extends pause in controls on critical mine",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXh2WUNSYmVSZkJLcmJoenphclhBTmJiMGZfOHBXQmhkRXE4UklsLXNoS254QU96QWdDTHFBSkZCQUc2M1JRWF96N3p3a29ka2E5SzlpcDFEb0lLM3ZwVF9PTzJLcm9SOXRaQUhFTzZCR2xNQU9pNDNKSjBVVHoySHoxOG0?oc=5",
+        "published": "2026-11-24"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "글로벌규제",
+        "title": "China to continue suspending export controls of dual-use items including gallium, germanium, antimony, superhard materials to US - Global Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zU3U0UVR6NV9FOTAzZEJBbnJPdTBqSC1QZDNtSzk3c3g2YXhjUUFhcjRyem9rWGtMX2tRd0RmMlJEck03VEU0UVRZS3lsWFBoZjA4VTJqaWEzS0xhWk5MNWZ3?oc=5\" target=\"_blank\">China to continue suspending export controls of dual-use items including gallium, germanium, an",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zU3U0UVR6NV9FOTAzZEJBbnJPdTBqSC1QZDNtSzk3c3g2YXhjUUFhcjRyem9rWGtMX2tRd0RmMlJEck03VEU0UVRZS3lsWFBoZjA4VTJqaWEzS0xhWk5MNWZ3?oc=5",
+        "published": "2026-11-24"
+      },
+      {
+        "source": "GoogleNews",
+        "lang": "en",
+        "topic": "글로벌규제",
+        "title": "A closer look at what Nvidia's leadership change means for chips - Sourceability",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVZRN3RKaGxSeUNQd3ExTzBXSnU1cUV5anpQSkVOREtOMGRTelkyS29oMWdXRThNaXVONjZYc20tSE1jRV84dk4xMDdod2UtckstZ3Vrb3JWRmcxanNxZGg5WkdNVG1IeEV5OS1VTlMxY1ZMcDJmQkRZa0tXRzRIajAycGN3cmVtSEJrcEx0cmsyZ05ycWFZazZ3?oc=5\" target=\"_blank\">A closer look at wh",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVZRN3RKaGxSeUNQd3ExTzBXSnU1cUV5anpQSkVOREtOMGRTelkyS29oMWdXRThNaXVONjZYc20tSE1jRV84dk4xMDdod2UtckstZ3Vrb3JWRmcxanNxZGg5WkdNVG1IeEV5OS1VTlMxY1ZMcDJmQkRZa0tXRzRIajAycGN3cmVtSEJrcEx0cmsyZ05ycWFZazZ3?oc=5",
+        "published": "2026-11-24"
+      }
+    ]
+  }
+}
