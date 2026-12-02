@@ -6,21 +6,29 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:39:01 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:08:56 +0900</lastBuildDate>
     <item>
-      <title>Veeco, 3D NAND용 레이저 스파이크 어닐링 장비 첫 출하</title>
+      <title>반도체 설계 AI, 작업 과정도 검증한다</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-03-0.html</link>
       <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-03-0.html</guid>
       <category>반도체소재</category>
-      <description>베코 인스트루먼츠가 3D NAND 고객사에 레이저 스파이크 어닐링(LSA) 시스템을 처음 출하했다. 밀리초 단위 고온 처리로 열 예산을 최소화하며 적층 메모리의 복잡한 어닐링 요건에 대응하는 장비다.</description>
+      <description>반도체 설계에 자율형 AI가 도입되면서 결과물뿐 아니라 입력 데이터와 도구 사용 과정까지 확인하는 문제가 제기됐다. EDA 업계는 기존 설계 검증 체계와 별도의 작업 이력 검증을 함께 논의하고 있다.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>삼성SDI, 음극재 없는 나트륨 금속 배터리 수명 18배 연장</title>
+      <title>프리엠스, 건설기계 배선 국산화 포상</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-03-1.html</link>
       <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-03-1.html</guid>
       <category>산업재</category>
-      <description>삼성SDI가 플루오린화 실란 기반 자기조립 단분자막 코팅으로 무음극 나트륨 금속 전지의 사이클 수명을 약 18배 늘리는 기술을 개발했다. 2.3Ah 셀 기준 500사이클 후 용량 유지율 95%를 달성했으며, 이는 사내 독자 연구로 나온 첫 나트륨 배터리 논문이다.</description>
+      <description>프리엠스 주흥식 대표가 건설기계용 와이어하네스 국산화 공로로 산업포장을 받았다. 건설기계인의 날에서는 하부주행체·유압 부품의 기술 자립과 협력사 공정 품질관리 성과도 포상 대상으로 선정됐다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>트라이맥스, 일본 레지스트 제거장비 판로 확대</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-03-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-03-2.html</guid>
+      <category>산업재</category>
+      <description>트라이맥스가 일본 독점 판매사 가네마쓰 PWS를 통해 포토레지스트 제거·표면처리 장비와 부품을 공급한다. 현지 판매와 서비스 기반을 연계하며, 양사는 SEMICON Japan 2026에 공동 참가한다.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
@@ -238,14 +246,6 @@
       <category>반도체소재</category>
       <description>AI 가속기의 전력 손실을 줄이기 위해 전압 조절 부품을 칩 가까이 배치하는 설계가 확산하고 있다. 인덕터·커패시터의 소형화와 패키지 내부 통합이 함께 추진된다.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>TSMC·삼성, 대중 반도체 출하 일시 중단</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-23-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-23-0.html</guid>
-      <category>글로벌</category>
-      <description>미국의 신규 수출규제 조치 발동 후 TSMC와 삼성전자가 중국 고객향 첨단 반도체 출하를 일시 중단했다. TSMC는 16nm 이하 공정 제품에 대해 미국 허가 없이는 중국 고객 주문을 받지 않기로 했으며, 첨단 패키징·HBM 탑재 제품은 28nm·40nm급도 제한 대상에 포함된다.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
