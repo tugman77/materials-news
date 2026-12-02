@@ -6,7 +6,23 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:06:43 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:39:01 +0900</lastBuildDate>
+    <item>
+      <title>Veeco, 3D NAND용 레이저 스파이크 어닐링 장비 첫 출하</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-03-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-03-0.html</guid>
+      <category>반도체소재</category>
+      <description>베코 인스트루먼츠가 3D NAND 고객사에 레이저 스파이크 어닐링(LSA) 시스템을 처음 출하했다. 밀리초 단위 고온 처리로 열 예산을 최소화하며 적층 메모리의 복잡한 어닐링 요건에 대응하는 장비다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>삼성SDI, 음극재 없는 나트륨 금속 배터리 수명 18배 연장</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-03-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-03-1.html</guid>
+      <category>산업재</category>
+      <description>삼성SDI가 플루오린화 실란 기반 자기조립 단분자막 코팅으로 무음극 나트륨 금속 전지의 사이클 수명을 약 18배 늘리는 기술을 개발했다. 2.3Ah 셀 기준 500사이클 후 용량 유지율 95%를 달성했으며, 이는 사내 독자 연구로 나온 첫 나트륨 배터리 논문이다.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>정부, 핵심광물 고위험 투자 지원 구상</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-02-0.html</link>
@@ -229,22 +245,6 @@
       <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-23-0.html</guid>
       <category>글로벌</category>
       <description>미국의 신규 수출규제 조치 발동 후 TSMC와 삼성전자가 중국 고객향 첨단 반도체 출하를 일시 중단했다. TSMC는 16nm 이하 공정 제품에 대해 미국 허가 없이는 중국 고객 주문을 받지 않기로 했으며, 첨단 패키징·HBM 탑재 제품은 28nm·40nm급도 제한 대상에 포함된다.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>GMG, 영국 UKBIC과 그래핀 배터리 셀 양산 계약</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-23-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-23-1.html</guid>
-      <category>산업재</category>
-      <description>호주 그래핀 소재 기업 GMG(Graphene Manufacturing Group)가 영국 배터리산업화센터 UKBIC(UK Battery Industrialisation Centre)과 그래핀 알루미늄이온 배터리 셀 제조 서비스 계약을 체결했다. 소재는 호주 브리즈번에서 공급하고 셀 생산은 영국 코번트리에서 담당하는 분리 구조다.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>Niron, 앨라배마에 희토류 대체 자석 공장 착공</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-23-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-23-2.html</guid>
-      <category>희귀금속</category>
-      <description>미국 Niron 매그네틱스가 앨라배마 주 도선에 18억 달러 규모 아이언 나이트라이드 영구자석 양산 캠퍼스 건설을 발표했다. 이 시설은 희토류를 사용하지 않는 세계 최초 상용 자석 공장으로, 5년 내 700개 고임금 일자리 창출을 목표로 한다.</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
