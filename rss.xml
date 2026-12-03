@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:08:56 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:08:34 +0900</lastBuildDate>
+    <item>
+      <title>반도체 특별회계·OLED 공정 예산 확정</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-04-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-04-0.html</guid>
+      <category>글로벌</category>
+      <description>2027년 반도체산업경쟁력강화특별회계와 OLED 공정 기술개발 예산이 확정됐다. 산업부 예산 확대에는 대형 신규 사업이 집중됐으며, R&amp;D는 본예산과 별도 기금을 함께 살펴야 한다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>아사히카세이·JNC, 감광성 PI 증산 협력</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-04-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-04-1.html</guid>
+      <category>반도체소재</category>
+      <description>아사히카세이가 JNC와 감광성 폴리이미드 생산 확대에 협력한다. 일본 내 JNC그룹 제조거점을 활용하며, 설비 개조와 품질보증 체계를 공동으로 검토한다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>라이프존·코볼드, 부룬디 니켈 공동개발</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-04-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-04-2.html</guid>
+      <category>희귀금속</category>
+      <description>라이프존메탈스와 코볼드메탈스가 부룬디 무송가티 니켈 프로젝트에서 협력한다. 지표 부근 라테라이트와 심부 황화광을 나눠 평가하며, 탐사 허가 이후 시추계획을 수립한다.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>반도체 설계 AI, 작업 과정도 검증한다</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-03-0.html</link>
@@ -222,30 +246,6 @@
       <category>희귀금속</category>
       <description>B2골드가 말리 페콜라 확장과 캐나다 구스 증산을 통해 2028년부터 연간 금 생산 100만 온스 초과를 추진한다. 인허가 지연과 조업 차질을 겪은 사업의 실행이 생산 회복의 전제다.</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>에이콘, SiGe 매립층으로 SOI 성능 개선</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-24-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-24-0.html</guid>
-      <category>반도체소재</category>
-      <description>에이콘이 초박막 SiGe 매립층을 활용한 SOI 기판 연구 결과를 공개했다. 무선주파수 신호 손실을 줄이는 기능과 트랜지스터 성능 개선을 함께 구현할 가능성을 제시했다.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>바스프, 양극재 집중 위해 재활용 매각</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-24-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-24-1.html</guid>
-      <category>산업재</category>
-      <description>바스프가 배터리 재활용 사업을 실리브에 넘기고 양극활물질에 집중한다. 거래에는 독일 전처리·시험 시설과 지식재산권, 고객 계약이 포함되며 종결은 규제 승인 등을 조건으로 한다.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 칩 수직 전력공급, 수동부품 통합</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-24-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-24-2.html</guid>
-      <category>반도체소재</category>
-      <description>AI 가속기의 전력 손실을 줄이기 위해 전압 조절 부품을 칩 가까이 배치하는 설계가 확산하고 있다. 인덕터·커패시터의 소형화와 패키지 내부 통합이 함께 추진된다.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
