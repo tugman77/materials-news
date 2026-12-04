@@ -160,9 +160,10 @@ def build_analysis_prompt(today_str: str, topics: dict, global_digest: str,
 - 이슈가 없는 분야는 "오늘 특이 이슈 없음"으로 표시
 - full_report_markdown 전체 분량은 6000자를 넘기지 마세요(넘을 것 같으면 ★★ 항목부터 줄이세요)
 
-telegram_summary는 순수 텍스트만 사용하고(HTML 태그, 마크다운 기호 금지) 3000자를 넘기지 마세요.
-★★★ 이슈 제목과 한 줄 기사각도, ★★ 이슈 제목만 분야별 나열, 마지막 줄에
-"총 N건 분석 | ★★★ N건 | ★★ N건" 형식으로 마무리하세요."""
+telegram_summary는 휴대폰에서 한눈에 읽는 요약입니다(2026-12-04 대표님: 간결하게).
+순수 텍스트만(HTML 태그, 마크다운 기호 금지), 전체 400자·6줄 이내.
+첫 줄 "총 N건 분석 | ★★★ N건 | ★★ N건", 이어서 ★★★ 이슈만 최대 3개를 "· 제목 — 기사각도(15자 안팎)" 한 줄씩.
+★★★가 없으면 "· 오늘 ★★★ 이슈 없음" 한 줄. ★★ 이하는 넣지 마세요(전체 리포트에만)."""
 
 
 def run_analysis(today_str: str, topics: dict, global_digest: str,
@@ -233,10 +234,10 @@ def main():
         f.write(full_report)
     print(f"✅ 브리핑 저장: {out_path} ({len(full_report)}자)")
 
-    header = f"📰 소재타임스 기사기획 브리핑 - {today_str}\n\n"
+    header = f"📰 소재타임스 기획 브리핑 {today_str}\n"
     msg = header + (telegram_summary or "(요약 없음 — 전체 리포트 파일 확인 필요)")
-    msg += f"\n\n전체 리포트: {out_path}"
-    send_telegram(msg[:4000])
+    msg += f"\n자세히: {os.path.basename(out_path)}"
+    send_telegram(msg[:1000])
 
 
 if __name__ == "__main__":

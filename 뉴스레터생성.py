@@ -459,17 +459,12 @@ def main():
         post_to_channel(nl_data, week_str, min(len(articles), DISPLAY_LIMIT), web_url)
 
         # 6. 텔레그램 완료 알림 (관리자용 — 발행 성공 확인)
+        # 2026-12-04 대표님: 간결하게 — 제목 한 줄과 건수만(본문은 웹판)
         headline = nl_data.get("headline", "")
-        week_signal = nl_data.get("week_signal", "")
-        picks = nl_data.get("top_picks", [])
-        picks_text = "\n".join(f"  📌 {p.get('title','')}" for p in picks[:3])
         tg_msg = (
-            f"✅ <b>소재타임스 주간 뉴스레터 생성 완료</b>\n"
-            f"{now_str} ({week_str})\n\n"
-            f"📰 {headline}\n\n"
-            f"이번 주 Pick:\n{picks_text}\n\n"
-            f"📡 WEEK SIGNAL: {week_signal[:80]}{'...' if len(week_signal) > 80 else ''}\n\n"
-            f"기사 {len(articles)}건 수록 | 파일: {filename}"
+            f"✅ <b>소재타임스 주간 뉴스레터 발행</b> ({week_str}, 기사 {len(articles)}건)\n"
+            f"📰 {headline[:60]}\n"
+            f"{web_url}"
         )
         send_telegram(tg_msg)
 
