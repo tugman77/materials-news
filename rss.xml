@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:08:34 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:07:10 +0900</lastBuildDate>
+    <item>
+      <title>독일, 재생전력 계통접속 개편 합의</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-05-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-05-0.html</guid>
+      <category>글로벌</category>
+      <description>독일 여당이 태양광·풍력의 계통접속 용량을 제한하고 초과 전력을 현장에서 활용하는 개편 방향에 합의했다. 저장장치 사업에서는 신규 접속 확보와 기존 발전소 접속점 활용을 구분해 살펴야 한다.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>고려아연, 게르마늄 중간재 판매 준비</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-05-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-05-1.html</guid>
+      <category>희귀금속</category>
+      <description>고려아연이 기존 제련설비를 활용해 게르마늄 중간재 생산을 시작하고 2027년 판매를 준비한다. 고순도 이산화게르마늄 생산은 2028년 상반기로 계획돼 있어 제품별 공급 일정을 구분해야 한다.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>DNP 인바 특허소송 승소, 잽 항소</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-05-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-05-2.html</guid>
+      <category>산업재</category>
+      <description>DNP가 OLED 마스크용 인바를 둘러싼 유럽 특허소송에서 일부 승소했고 잽은 항소했다. 판결 대상은 특정 두께의 제품이며, 국내 마스크 업체의 조달에 미칠 영향은 소송 범위와 후속 판단을 살펴야 한다.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>반도체 특별회계·OLED 공정 예산 확정</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-04-0.html</link>
@@ -222,30 +246,6 @@
       <category>반도체소재</category>
       <description>AI를 활용한 반도체 설계 재사용에서 제조 가능성과 비용 검증이 과제로 나타났다. 파운드리·후공정·공정 장비 업체에 나뉜 데이터와 실제 구현 조건이 자동화 범위를 제한한다.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>알릭스랩스, DRAM 비아 개구 축소 실증</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-25-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-25-0.html</guid>
-      <category>반도체소재</category>
-      <description>알릭스랩스가 EUV로 형성한 비아에 원자층 식각을 적용해 평균 개구 지름을 약 32% 줄였다. 초기 개념검증 결과로, 메모리 소재 적층 구조와의 호환성 및 공정 확장성을 추가 평가한다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>슈미트, 유리기판 관통비아 도금장비 출시</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-25-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-25-1.html</guid>
-      <category>산업재</category>
-      <description>슈미트가 유리 코어 기판의 관통비아를 아래에서부터 구리로 채우는 패널 도금 플랫폼을 출시했다. 회사는 최대 50:1 종횡비에서 빈 공간 없는 충전이 가능하다고 밝혔다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>B2골드, 연간 금 100만 온스 회복 추진</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-25-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-25-2.html</guid>
-      <category>희귀금속</category>
-      <description>B2골드가 말리 페콜라 확장과 캐나다 구스 증산을 통해 2028년부터 연간 금 생산 100만 온스 초과를 추진한다. 인허가 지연과 조업 차질을 겪은 사업의 실행이 생산 회복의 전제다.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
