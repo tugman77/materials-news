@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:07:10 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:07:07 +0900</lastBuildDate>
+    <item>
+      <title>미 인허가 개편, 전력망 투자절차 손질</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-06-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-06-0.html</guid>
+      <category>글로벌</category>
+      <description>미국이 에너지 인프라의 환경심사와 인허가 절차를 개편하는 법률을 마련했다. 데이터센터용 전력 인프라 비용을 해당 사업자가 부담하도록 하는 내용도 포함됐다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ASP, 농축 실리콘 첫 상업규모 생산</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-06-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-06-1.html</guid>
+      <category>반도체소재</category>
+      <description>ASP아이소토프스가 농축 실리콘-28의 첫 상업 규모 배치 생산을 마쳤다. 웨이퍼 위에 박막을 형성해 농축도별 열전도 특성을 비교할 예정으로, 방열 성능 검증은 후속 과제로 남았다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>코솔러스, 회수 흑연 정제 실증 추진</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-06-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-06-2.html</guid>
+      <category>산업재</category>
+      <description>코솔러스가 사용 후 배터리에서 회수한 흑연을 유도가열로 정제하는 기술을 CES 2027에서 소개한다. 실험실 검증을 마쳤으며, 제품 출시를 목표로 파일럿 실증과 고객사 평가를 진행하고 있다.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>독일, 재생전력 계통접속 개편 합의</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-05-0.html</link>
@@ -222,30 +246,6 @@
       <category>희귀금속</category>
       <description>사이클릭 머티리얼스가 독일 슈코파우에 유럽 첫 자석 회수시설을 추진한다. 폐기물에서 자석을 회수한 뒤 별도 화학처리 거점으로 보내 희토류 산화물로 정제·분리하는 공급망을 구축할 계획이다.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미 과잉생산 관세안, 한국 15% 제시</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-26-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-26-0.html</guid>
-      <category>글로벌</category>
-      <description>USTR이 한국에 과잉생산 관세 15%를 제안했지만 협의 불발 시 25%까지 높일 가능성을 열어뒀다. 기존 232조 관세 대상은 제외하며, 의견수렴과 공청회 뒤 최종안을 정한다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>OLED 소재사 에스에프씨, 공모 철회</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-26-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-26-1.html</guid>
-      <category>산업재</category>
-      <description>OLED 소재 기업 에스에프씨가 기관 수요예측 뒤 공모를 철회했다. 반기 영업이익이 직전 사업연도 전체 실적을 넘어섰지만 상장 절차를 이어가지 못했다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>AI 반도체 설계 재사용, 공정 검증 과제</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-26-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-26-2.html</guid>
-      <category>반도체소재</category>
-      <description>AI를 활용한 반도체 설계 재사용에서 제조 가능성과 비용 검증이 과제로 나타났다. 파운드리·후공정·공정 장비 업체에 나뉜 데이터와 실제 구현 조건이 자동화 범위를 제한한다.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
