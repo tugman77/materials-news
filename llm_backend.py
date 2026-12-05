@@ -55,6 +55,25 @@ def _codex_limited() -> bool:
         return False
 
 
+# 2026-12-05 AI 배분(컨트롤타워/배분.js가 1시간마다 쓰는 ~/Library/Logs/aios-배분.json): 집필 몫 중 Claude 몫만큼 확률로 Claude가 쓴다.
+# 파일이 없거나 3시간 넘게 오래되면 예전처럼 Codex(한도 신호만 확인).
+_ALLOC_FILE = os.path.expanduser("~/Library/Logs/aios-배분.json")
+
+
+def _alloc_claude() -> bool:
+    import random as _rd
+    import time as _tm
+    from datetime import datetime as _dt
+    try:
+        with open(_ALLOC_FILE, encoding="utf-8") as f:
+            r = json.load(f)
+        if _tm.time() - _dt.fromisoformat(r["at"].replace("Z", "+00:00")).timestamp() > 3 * 3600:
+            return False
+        return _rd.random() < float(r.get("작업", {}).get("집필", {}).get("claude", 0))
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def _mark_codex_limit(job: str) -> None:
     try:
         import datetime as _dt
@@ -192,7 +211,7 @@ def call_tool(request_params: dict, tool_name: str, effort: str = "") -> dict:
     # TCC 블록을 피하려면 cwd가 ~/Desktop 밖이어야 한다 (위 CLAUDE_CODE_CWD 주석 참조)
     os.makedirs(CLAUDE_CODE_CWD, exist_ok=True)
 
-    if LLM_WRITER == "codex" and tool_name in CODEX_TOOLS and not _codex_limited():
+    if LLM_WRITER == "codex" and tool_name in CODEX_TOOLS and not _codex_limited() and not _alloc_claude():
         try:
             return _call_codex(full_prompt, tool)
         except Exception as e:  # noqa: BLE001 — 어떤 실패든 Claude가 이어받는다
