@@ -107,14 +107,31 @@ def _mark_codex_limit(job: str) -> None:
     except Exception:  # noqa: BLE001
         pass
 
-def enabled() -> bool:
+def _codex_allowed(job: str) -> bool:
+    """AI 배분(컨트롤타워/배분.js, 12-05): ~/Library/Logs/aios-배분.json 의 작업.<job> 에 codex 몫이 있어야 Codex를 부른다.
+    파일이 없거나 깨지면 예전처럼 허용."""
+    try:
+        with open(os.path.expanduser("~/Library/Logs/aios-배분.json"), encoding="utf-8") as f:
+            share = (json.load(f).get("작업") or {}).get(job)
+        return not isinstance(share, dict) or (share.get("codex") or 0) > 0
+    except Exception:
+        return True
+
+
+def _codex_ready() -> bool:
     if os.environ.get("AI_IMAGE", "1") == "0" or os.environ.get("GITHUB_ACTIONS"):
         return False
     return bool(_CODEX) and not _down and not _codex_limited()
 
 
+def enabled() -> bool:
+    """AI 설명 도식(그림)을 Codex로 그려도 되는가."""
+    return _codex_ready() and _codex_allowed("그림")
+
+
 def vision_enabled() -> bool:
-    return enabled() and os.environ.get("AI_IMAGE_VISION", "1") != "0"
+    """스톡 사진 판정을 Codex로 해도 되는가(예전 경로 — 공용 이미지검색이 없을 때만 쓴다)."""
+    return _codex_ready() and _codex_allowed("사진판정") and os.environ.get("AI_IMAGE_VISION", "1") != "0"
 
 
 def photo_mode_enabled() -> bool:
@@ -329,7 +346,17 @@ def _generate_once(title: str, keyword: str, category: str, out_path: str, allow
 
 def mark(article: dict, ai: bool) -> None:
     """기사에 AI 도식 캡션을 붙이거나(ai=True), 이전에 붙은 AI 캡션을 거둔다(실제 사진으로 바뀐 경우).
-    직접 쓴 image_caption(수동 기사)은 건드리지 않는다."""
+    직접 쓴 image_caption(수동 기사)은 건드리지 않는다.
+    2026-12-05: 공용 이미지검색이 고른 사진이면 출처 캡션(작가·출처·라이선스)을 붙인다."""
+    import 공용사진
+    credit = None if ai else 공용사진.caption_for(article.get("image_url"))
+    if credit:
+        article.pop("image_ai", None)
+        article.pop("image_ai_type", None)
+        article["image_caption"] = credit
+        return
+    if not ai and str(article.get("image_caption") or "").startswith(공용사진.CAPTION_PREFIX):
+        article.pop("image_caption", None)   # 사진이 바뀌었는데 예전 출처 캡션이 남지 않게
     if ai:
         kind = _MODES.get(os.path.normpath(article.get("image_url") or ""), "diagram")
         article["image_ai"] = True

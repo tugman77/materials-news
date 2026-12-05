@@ -14,6 +14,7 @@ import 이미지필터    # 이미지 키워드 오매칭(예: wafer → 과자)
 import 이미지소스    # 외부 이미지 소스 API (Unsplash/Pexels/Pixabay) — 기사검수.py와 공용
 import 이미지풀      # 카테고리별 큐레이션 풀 (로컬 self-host + Unsplash hotlink) — 공용
 import 이미지생성    # AI 설명 도식 + 스톡 사진 적합성 판정 (ChatGPT/Codex 구독, 로컬 전용) — 기사검수.py와 공용
+import 공용사진    # 공용 이미지검색 연결 (2026-12-05) — 대표 사진 찾기·판정·출처 캡션
 import 최신필터    # 7일 넘은 수집 기사 제외 (2026-10-26)
 import 원문검증    # 원문 대조 → 부분 수정·재대조·보류 (2026-11-10)
 import 원문대조    # 영문 수치 환산표 (2026-11-22)
@@ -1239,12 +1240,20 @@ def _download_single_image(keyword: str, img_path: str, category: str = "", seed
 
     # 소스 우선순위(풀은 소진 시 재시도용으로 여러 번 시도)
     # 외부 소스 목록은 이미지소스.py가 키 등록 상태를 보고 결정한다 — 기사검수.py와 동일.
-    order: list[str] = list(이미지소스.available_sources())
+    # 2026-12-05 공용 이미지검색 — 공용 도구(검색라인·판정 2회 YES)가 먼저 찾는다.
+    # 큐레이션 풀·picsum(검사 안 된 사진)은 쓰지 않는다(대표님 결정: 맞는 사진이 없으면 사진 없이 발행).
+    shared = 공용사진.find(title or keyword, keyword, img_path)
+    if shared is not None and shared.get("ok"):
+        h = hashlib.md5(shared["bytes"]).hexdigest()
+        _run_hashes.add(h)
+        _downloaded_hashes.add(h)
+        (AI_IMAGE_PATHS.add if shared.get("ai") else AI_IMAGE_PATHS.discard)(img_path)
+        print(f"   → 이미지 저장: {img_path} (공용 이미지검색)")
+        return True
+    # 공용 검색이 있으면 스톡 재검색 없이 AI 도식만, 없으면(맥 밖) 예전 스톡 검색 + 판정
+    order: list[str] = [] if shared is not None else list(이미지소스.available_sources())
     if 이미지생성.enabled():
-        order.append("ai")   # 스톡 검색이 실패했거나 사진이 안 맞을 때 — 풀·picsum(무관 사진)보다 먼저
-    # 풀은 중복 거부 시 다음 후보로 넘어갈 수 있도록 풀 크기만큼 재시도
-    order += ["unsplash_pool"] * max(이미지풀.size(category or "반도체소재"), 8)
-    order.append("picsum")
+        order.append("ai")   # 맞는 사진이 없을 때 AI 설명 도식(로컬 맥 전용)
 
     pool_try = 0
     skip_stock = False   # 스톡 사진이 기사와 안 맞는다고 판정되면 나머지 스톡 소스는 건너뛰고 AI로 간다
@@ -1292,11 +1301,16 @@ def _download_single_image(keyword: str, img_path: str, category: str = "", seed
                     continue
                 content = resp.content
                 # 스톡 사진이 기사와 맞는지 ChatGPT가 본다. 안 맞으면 버리고 AI 도식으로.
-                if source in 이미지소스.FETCHERS and 이미지생성.vision_enabled() \
-                        and 이미지생성.photo_fits(content, title or keyword, keyword) is False:
-                    print(f"   → 사진이 기사와 맞지 않음 [{source}] → AI 도식으로 대체")
-                    skip_stock = True
-                    continue
+                if source in 이미지소스.FETCHERS:
+                    # 2026-12-05: 판정을 못 한 사진도 쓰지 않는다(예전엔 판정 불가면 그대로 썼다)
+                    fits = 이미지생성.photo_fits(content, title or keyword, keyword) if 이미지생성.vision_enabled() else None
+                    if fits is not True:
+                        if fits is False:
+                            print(f"   → 사진이 기사와 맞지 않음 [{source}] → AI 도식으로 대체")
+                            skip_stock = True
+                        else:
+                            print(f"   → 사진 판정 불가 [{source}] — 쓰지 않음")
+                        continue
 
             # MD5 중복 체크. 외부 소스는 과거 날짜까지(_downloaded_hashes),
             # 큐레이션 풀은 이번 실행만(_run_hashes) 대조한다 — 위 주석 참조.
