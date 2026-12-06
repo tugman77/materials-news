@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:07:07 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:15:29 +0900</lastBuildDate>
+    <item>
+      <title>EU·네덜란드, 미 장비통제안에 우려</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-07-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-07-0.html</guid>
+      <category>글로벌</category>
+      <description>유럽연합 집행위원회와 네덜란드가 미국의 MATCH 법안에 우려를 전달했다. 반도체 제조장비의 대중국 수출을 추가로 제한할 수 있는 법안으로, 동맹 간 통제 방식이 쟁점이다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>타이요·imec, 500nm 재배선 실증</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-07-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-07-1.html</guid>
+      <category>반도체소재</category>
+      <description>타이요홀딩스와 imec이 감광성 절연재를 이용한 미세 재배선 공정을 평가했다. 최소 선폭 500nm 패턴과 공정 호환성을 확인했으며, 비아를 포함한 적층 구조와 신뢰성 검증을 이어간다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>로오딘, 청색 인광 수명 개선 공개</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-07-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-07-2.html</guid>
+      <category>산업재</category>
+      <description>로오딘이 청색 인광 소재의 수명·효율 개선에 관한 자체 비교평가 결과를 발표했다. 평가용 키트 공급에 이어 글로벌 패널사와 시제품 및 양산 적용을 협의하고 있다.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>미 인허가 개편, 전력망 투자절차 손질</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-06-0.html</link>
@@ -222,30 +246,6 @@
       <category>희귀금속</category>
       <description>MH머트리얼즈가 한국재료연구원의 영구자석 제조기술을 이전받아 사업화에 착수했다. 중희토류를 배제하고 네오디뮴 사용량을 줄이는 기술로, 2028년 파일럿 시운전과 고객사 검증을 추진한다.</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미 반도체 투자세액공제 5년 연장안 발의</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-27-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-27-0.html</guid>
-      <category>글로벌</category>
-      <description>미 상원의원들이 반도체 첨단제조 투자세액공제를 5년 연장하는 법안을 발의했다. 반도체산업협회는 연말 종료를 앞둔 공제의 연장을 촉구했으며, 법안 통과는 아직 확정되지 않았다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>이엠에스, 정전척용 합금 타깃 검증</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-27-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-27-1.html</guid>
-      <category>반도체소재</category>
-      <description>이엠에스가 반도체 정전척 히터에 적용할 고밀도 합금 타깃과 코팅 기술을 검증하고 있다. 소재 제조부터 박막 형성·평가까지 자체 체계를 구축했으며, 양산 적용을 위한 고객 평가가 진행 중이다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>사이클릭, 독일에 폐자석 회수 거점 추진</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-27-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-27-2.html</guid>
-      <category>희귀금속</category>
-      <description>사이클릭 머티리얼스가 독일 슈코파우에 유럽 첫 자석 회수시설을 추진한다. 폐기물에서 자석을 회수한 뒤 별도 화학처리 거점으로 보내 희토류 산화물로 정제·분리하는 공급망을 구축할 계획이다.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
