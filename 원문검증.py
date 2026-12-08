@@ -92,6 +92,7 @@ def verify_one(a, issues, src_text, srcs):
     rec = {"title": a.get("title", ""), "before": sum(map(len, a["body"])), "fixed": [], "recheck_left": [], "how": ""}
     if issues is None:
         rec["hold"] = "원문 대조 실패"
+        rec["after"] = rec["before"]  # verify_all 출력이 after를 읽는다(12-08 KeyError로 발행 중단)
         return rec
     hold, fixable = "", []
     for i in issues:
