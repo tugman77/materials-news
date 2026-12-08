@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:17:49 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:08:09 +0900</lastBuildDate>
+    <item>
+      <title>태양광 구조물 인증·입찰기준 개편 논의</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-09-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-09-0.html</guid>
+      <category>글로벌</category>
+      <description>태양광 지지구조물의 내식성과 안전성을 인증하고 입찰에 반영하자는 요구가 국회 토론회에서 나왔다. 정부는 시공기준 보완을 추진하되 원산지 가점에는 통상 마찰 가능성을 제기했다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>데카·니콘, 칩렛 위치 맞춰 배선 보정</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-09-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-09-1.html</guid>
+      <category>산업재</category>
+      <description>데카와 니콘이 칩렛 위치에 맞춰 배선 패턴을 수정하는 기술의 결합을 검토한다. 적응형 패터닝을 디지털 노광 시스템에 통합하는 구상으로, 실제 적용에는 별도의 라이선스 계약이 필요하다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>웨이퍼 검사, 연마 뒤 결함·뒷면까지</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-09-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-09-2.html</guid>
+      <category>산업재</category>
+      <description>반도체 전공정 검사에서 연마 후 결함과 웨이퍼 전체의 이상 분포, 가장자리·뒷면 상태를 함께 살피는 접근이 제시됐다. 검사 민감도뿐 아니라 오검출과 처리속도를 공정별로 조정하는 것이 핵심이다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>EU 재생원료 기준 앞두고 BMW 실증</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-08-0.html</link>
@@ -222,30 +246,6 @@
       <category>희귀금속</category>
       <description>포르툼이 핀란드에서 재활용 원료로 배터리급 황산니켈·황산코발트·수산화리튬 고객용 시료를 생산했다. 파일럿 결과이며 생산량과 회수율, 고객사는 공개되지 않았다.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>가봉 원광 수출금지, 망간 가공 재편</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-29-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-29-0.html</guid>
-      <category>글로벌</category>
-      <description>가봉과 가나가 망간 원료의 현지 가공을 확대하는 정책을 추진하고 있다. 원광 수출 제한 일정과 합금 생산시설 구축 시점, 수입국의 통상 조건이 공급망 재편의 변수다.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인디엄코퍼레이션, 패키징 소재 전시</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-29-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-29-1.html</guid>
-      <category>반도체소재</category>
-      <description>인디엄코퍼레이션이 싱가포르 EPTC에서 접합·방열 소재를 선보인다. 포름산 리플로용 솔더와 고체·액체 금속 열계면재를 중심으로 공정별 적용 방식을 제시한다.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>국도화학, 고기능 에폭시 사업 확대</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-29-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-29-2.html</guid>
-      <category>산업재</category>
-      <description>국도화학이 고기능성 에폭시수지 확대와 원재료 내재화를 추진하고 있다. 전기·전자용 절연·보호 소재와 풍력용 복합재료 등이 적용 분야이며, 고객 인증과 생산 안정화가 사업 실행 조건이다.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
