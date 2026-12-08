@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:15:29 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:17:49 +0900</lastBuildDate>
+    <item>
+      <title>EU 재생원료 기준 앞두고 BMW 실증</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-08-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-08-0.html</guid>
+      <category>글로벌</category>
+      <description>유럽연합은 전기차 배터리에 재생원료 최소 함량 기준을 적용할 예정이다. BMW는 기계적으로 회수한 소재를 시험용 셀 생산에 다시 투입하고 있다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>후지필름, 필름형 절연재에 7㎛ 비아</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-08-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-08-1.html</guid>
+      <category>반도체소재</category>
+      <description>후지필름이 첨단 패키징용 감광성 폴리이미드 필름의 시료 생산을 시작했다. 회사는 10㎛ 두께의 필름에서 직경 7㎛ 비아를 구현했다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>구미, 양극재 공정·셀 평가센터 개소</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-08-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-08-2.html</guid>
+      <category>산업재</category>
+      <description>구미국가산업단지 확장단지에 이차전지 소재공정지원센터가 문을 열었다. 양극재 제조부터 10Ah급 파우치셀 제작과 성능평가까지 지원한다.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>EU·네덜란드, 미 장비통제안에 우려</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-07-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>국도화학이 고기능성 에폭시수지 확대와 원재료 내재화를 추진하고 있다. 전기·전자용 절연·보호 소재와 풍력용 복합재료 등이 적용 분야이며, 고객 인증과 생산 안정화가 사업 실행 조건이다.</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>EU 배터리 여권, 소재 데이터 연계 과제</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-28-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-28-0.html</guid>
-      <category>글로벌</category>
-      <description>EU 배터리 여권 시행을 앞두고 국내 소재업체에 원재료·탄소발자국 정보 요청이 이어지고 있다. 소재업체의 직접 발급 의무와 고객사에 대한 정보 제공을 구분하고, 서로 다른 데이터 양식을 연결하는 작업이 과제로 떠올랐다.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>EIB·IDC, 아프리카 광물 가공 금융</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-28-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-28-1.html</guid>
-      <category>희귀금속</category>
-      <description>유럽투자은행과 남아공 산업개발공사가 아프리카 핵심광물 사업에 최대 3억 유로를 공동 제공한다. 현지 가공·정련과 산업 발전을 지원하되 유럽 가치사슬과의 연결을 사업 조건으로 제시했다.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>MH머트리얼즈, 중희토류 없는 자석 추진</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-28-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-28-2.html</guid>
-      <category>희귀금속</category>
-      <description>MH머트리얼즈가 한국재료연구원의 영구자석 제조기술을 이전받아 사업화에 착수했다. 중희토류를 배제하고 네오디뮴 사용량을 줄이는 기술로, 2028년 파일럿 시운전과 고객사 검증을 추진한다.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
