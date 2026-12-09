@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:08:09 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:14:35 +0900</lastBuildDate>
+    <item>
+      <title>EU, 무역보복 대응 신속 집행안 추진</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-10-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-10-0.html</guid>
+      <category>글로벌</category>
+      <description>EU 집행위원회가 상대국의 무역보복에 신속히 대응하는 ReadyEU 입법안을 제시했다. 회원국 사전 동의 없이 관세·수입쿼터 등을 발동하는 절차가 핵심이며, 아직 시행이 확정된 제도는 아니다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>비컨, 희토류 이득재료로 광회로 집적</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-10-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-10-1.html</guid>
+      <category>반도체소재</category>
+      <description>비컨 포토닉스가 희토류 광학 이득재료를 실리콘 포토닉스 회로에 통합하는 플랫폼을 공개했다. 초기 상업 생산으로 전환 중이며, 투자 유치액은 2000만 달러다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>나노입자 첨가로 리튬 보호막 개선</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-10-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-10-2.html</guid>
+      <category>산업재</category>
+      <description>텔아비브대·와이즈만연구소 연구진이 전해액 첨가물로 리튬 표면 보호막을 강화하는 방법을 제시했다. 여러 전지 조합에서 수명 개선을 보고했지만 상용 크기 셀로의 확장성은 확인이 필요하다.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>태양광 구조물 인증·입찰기준 개편 논의</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-09-0.html</link>
@@ -222,30 +246,6 @@
       <category>희귀금속</category>
       <description>남아공 버지니아 가스 프로젝트가 시운전을 마치고 액화헬륨 생산에 들어갔다. 기존 계약에 따른 첫 공급을 준비 중이며, 설계 생산능력 도달과 실제 수출 실적은 추가 확인이 필요하다.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>국내생산세액공제, 적자기업 지원 쟁점</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-30-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-30-0.html</guid>
-      <category>글로벌</category>
-      <description>반도체·핵심소재 등을 대상으로 하는 국내생산세액공제 논의에서 적자기업 지원 방식이 쟁점으로 남았다. 직접환급·공제권 양도 요구와 선지급 방안이 제시됐지만 구체적인 제도는 확정되지 않았다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>포스코 임금합의안 가결, 조인식 예정</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-30-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-30-1.html</guid>
-      <category>산업재</category>
-      <description>포스코 임금협약 2차 잠정합의안이 조합원 투표에서 가결됐다. 기본임금 인상과 일시금 지급에 합의했으며, 노사는 12월 초순 조인식을 진행할 전망이다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>포르툼, 재활용 금속 고객용 시료 생산</title>
-      <link>https://www.materialtimes.co.kr/news/2026-11-30-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-11-30-2.html</guid>
-      <category>희귀금속</category>
-      <description>포르툼이 핀란드에서 재활용 원료로 배터리급 황산니켈·황산코발트·수산화리튬 고객용 시료를 생산했다. 파일럿 결과이며 생산량과 회수율, 고객사는 공개되지 않았다.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
