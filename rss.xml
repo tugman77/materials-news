@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:14:35 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:12:37 +0900</lastBuildDate>
+    <item>
+      <title>휴스턴대, 웨이퍼 위 박막 입체화</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-11-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-11-0.html</guid>
+      <category>반도체소재</category>
+      <description>휴스턴대 연구진이 실리콘 웨이퍼 위에서 만든 고분자 박막을 분리한 뒤 입체 구조로 바꾸는 공정을 개발했다. 곡면 반사체를 제작해 빛을 모으고 방향을 조절하는 기능을 시연했다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>솔라라, 미국 리튬 탐사자산 인수</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-11-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-11-1.html</guid>
+      <category>희귀금속</category>
+      <description>솔라라 미네랄스가 문릿 리소시스 인수 계약을 맺고 미국 리튬 탐사사업을 확보한다. 두 사업지는 아직 시추 전 단계로, 회사는 자금조달과 탐사를 병행할 계획이다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>건설용 철강, 내년 수요 1~5% 증가 전망</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-11-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-11-2.html</guid>
+      <category>산업재</category>
+      <description>한국건설산업연구원이 2027년 건설용 철강수요의 완만한 증가를 전망했다. 주택 부진이 회복을 제한하는 가운데 데이터센터는 판재류 중심의 별도 수요처로 분석됐다.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>EU, 무역보복 대응 신속 집행안 추진</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-10-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>엡손이 만즈아시아와 반도체 기판에 기능성 소재를 도포하는 잉크젯 기술의 적용을 추진한다. 연구시설을 통한 고객 검증에 이어 양산 규모를 고려한 장비 개발도 진행한다.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>지질연 연구진, 광물 추적성 전략 제시</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-01-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-01-0.html</guid>
-      <category>희귀금속</category>
-      <description>한국지질자원연구원 연구자들이 신간을 통해 공급처 다변화와 국내 가공, 회수 체계를 연결하는 자원안보 전략을 제시했다. 광물별 공정 의존도를 파악하고 원산지·유통 경로를 추적하는 역량을 강조했다.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>폴더블 소재, 반복 굴곡 내구성 과제</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-01-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-01-1.html</guid>
-      <category>산업재</category>
-      <description>플렉서블 디스플레이 공급망에서 커버유리와 투명 필름, 광학 부품의 반복 굴곡 성능이 주요 과제로 제시됐다. 소재 채택 여부와 패널사의 투자 일정은 구분해 살펴야 할 변수다.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>남아공 버지니아, 액화헬륨 생산 개시</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-01-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-01-2.html</guid>
-      <category>희귀금속</category>
-      <description>남아공 버지니아 가스 프로젝트가 시운전을 마치고 액화헬륨 생산에 들어갔다. 기존 계약에 따른 첫 공급을 준비 중이며, 설계 생산능력 도달과 실제 수출 실적은 추가 확인이 필요하다.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
