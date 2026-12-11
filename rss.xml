@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:12:37 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:11:35 +0900</lastBuildDate>
+    <item>
+      <title>두산, 실트론 인수 앞두고 웨이퍼 통합 준비</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-12-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-12-0.html</guid>
+      <category>반도체소재</category>
+      <description>두산이 SK실트론 인수 완료에 앞서 전담 조직을 통해 웨이퍼 사업개발과 연구기획을 추진한다. 기존 동박적층판·반도체 테스트 사업에 웨이퍼 제조를 연결하는 구상이다.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인도 반도체 지원, 소재·장비까지 확대</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-12-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-12-1.html</guid>
+      <category>글로벌</category>
+      <description>인도 반도체 미션 2단계가 설계·생산뿐 아니라 소재와 장비를 지원 범위에 포함했다. 해외 전문지 기고는 특수가스·화학제품의 수입 의존과 국내 지식재산 확보를 실행 과제로 짚었다.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>창원 극한소재 실증시설, 2029년 완공 목표</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-12-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-12-2.html</guid>
+      <category>산업재</category>
+      <description>과기정통부와 한국재료연구원이 창원에서 극한소재 실증연구시설 건설에 들어갔다. 초고온·극저온 등의 환경에서 전략소재와 부품을 검증하고, 완공 후 산업계와 연구자에게 개방한다.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>휴스턴대, 웨이퍼 위 박막 입체화</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-11-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>트라이맥스가 일본 독점 판매사 가네마쓰 PWS를 통해 포토레지스트 제거·표면처리 장비와 부품을 공급한다. 현지 판매와 서비스 기반을 연계하며, 양사는 SEMICON Japan 2026에 공동 참가한다.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>정부, 핵심광물 고위험 투자 지원 구상</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-02-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-02-0.html</guid>
-      <category>글로벌</category>
-      <description>핵심광물 사업의 투자 위험을 정부가 분담하는 지원 방안이 국회 포럼에서 제시됐다. 산업통상부는 원료 확보와 정·제련, 소재 공급을 연결하는 사업 단위 지원도 추진할 계획이다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미 NRC, 레이저 우라늄 농축시설 허가</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-02-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-02-1.html</guid>
-      <category>희귀금속</category>
-      <description>미 원자력규제위원회가 GLE의 파두카 레이저 농축시설 건설·운영을 허가했다. 상업생산 목표는 2030년이며, 최종 투자 결정과 상업 규모의 기술 입증은 남아 있다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>엡손, 반도체 소재 잉크젯 도포 확대</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-02-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-02-2.html</guid>
-      <category>산업재</category>
-      <description>엡손이 만즈아시아와 반도체 기판에 기능성 소재를 도포하는 잉크젯 기술의 적용을 추진한다. 연구시설을 통한 고객 검증에 이어 양산 규모를 고려한 장비 개발도 진행한다.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
