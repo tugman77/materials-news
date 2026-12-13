@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:13:43 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:14:10 +0900</lastBuildDate>
+    <item>
+      <title>에스티영원, 나노 냉각소재 개발 추진</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-14-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-14-0.html</guid>
+      <category>산업재</category>
+      <description>에스티영원이 AI 데이터센터용 나노 냉각소재와 냉각수 분배장치 개발을 추진한다. 분리막 설비에서 확보한 가공·유체 제어 기술을 열관리 소재와 부품으로 확장하는 사업이다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>실리콘 광도파로, 곡선 형상 검증 확대</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-14-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-14-1.html</guid>
+      <category>반도체소재</category>
+      <description>실리콘 포토닉스 검증에서 광도파로의 폭과 곡률, 경로 길이를 확인하는 기술이 확대되고 있다. 최종 배치 데이터에서 곡선 구조를 인식하고 설계 모델과 비교하는 방식이다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>아이엠골드, 코테 금 매장량 93% 확대</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-14-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-14-2.html</guid>
+      <category>희귀금속</category>
+      <description>아이엠골드가 고슬린 광체를 반영해 코테의 금 매장량과 생산계획을 수정했다. 예상 운영기간은 2061년까지 늘었지만, 고슬린 채굴에는 추가 인허가와 원주민 공동체 협의가 남아 있다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>미 배터리 조사, 전극재·제어장치 포함</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-13-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>DNP가 OLED 마스크용 인바를 둘러싼 유럽 특허소송에서 일부 승소했고 잽은 항소했다. 판결 대상은 특정 두께의 제품이며, 국내 마스크 업체의 조달에 미칠 영향은 소송 범위와 후속 판단을 살펴야 한다.</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>반도체 특별회계·OLED 공정 예산 확정</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-04-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-04-0.html</guid>
-      <category>글로벌</category>
-      <description>2027년 반도체산업경쟁력강화특별회계와 OLED 공정 기술개발 예산이 확정됐다. 산업부 예산 확대에는 대형 신규 사업이 집중됐으며, R&amp;D는 본예산과 별도 기금을 함께 살펴야 한다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>아사히카세이·JNC, 감광성 PI 증산 협력</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-04-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-04-1.html</guid>
-      <category>반도체소재</category>
-      <description>아사히카세이가 JNC와 감광성 폴리이미드 생산 확대에 협력한다. 일본 내 JNC그룹 제조거점을 활용하며, 설비 개조와 품질보증 체계를 공동으로 검토한다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>라이프존·코볼드, 부룬디 니켈 공동개발</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-04-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-04-2.html</guid>
-      <category>희귀금속</category>
-      <description>라이프존메탈스와 코볼드메탈스가 부룬디 무송가티 니켈 프로젝트에서 협력한다. 지표 부근 라테라이트와 심부 황화광을 나눠 평가하며, 탐사 허가 이후 시추계획을 수립한다.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
