@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:14:10 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:16:00 +0900</lastBuildDate>
+    <item>
+      <title>CMP 슬러리, 공급 중 입자 응집 감지 과제</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-15-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-15-0.html</guid>
+      <category>반도체소재</category>
+      <description>CMP 슬러리의 입자 응집을 공급 중에 감지하고 교정하는 통합 관리 방안이 제시됐다. 농도·밀도 측정만으로 잡기 어려운 일시적 이상을 실제 사용 지점 가까이에서 확인하자는 제안이다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>솔룸신소재, 10㎛ STS 포일 양산 포상</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-15-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-15-1.html</guid>
+      <category>산업재</category>
+      <description>솔룸신소재가 10㎛급 스테인리스 포일 양산 기술로 국무총리표창을 받았다. 지름이 다른 롤을 사용하는 독자 압연 기술을 바탕으로 전고체전지와 정밀 전자기기용 소재를 개발하고 있다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>도시광산, 핵심광물 확보 대안 제시</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-15-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-15-2.html</guid>
+      <category>희귀금속</category>
+      <description>인시아드 연구진이 핵심광물 부족에 대응하려면 소재 사용량 절감과 함께 폐제품 회수·재활용 투자가 필요하다고 분석했다. 자원 부족이 심할 때는 소재 절감이 오히려 신규 원료 소비를 늘릴 수 있다는 지적이다.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>에스티영원, 나노 냉각소재 개발 추진</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-14-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>코솔러스가 사용 후 배터리에서 회수한 흑연을 유도가열로 정제하는 기술을 CES 2027에서 소개한다. 실험실 검증을 마쳤으며, 제품 출시를 목표로 파일럿 실증과 고객사 평가를 진행하고 있다.</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>독일, 재생전력 계통접속 개편 합의</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-05-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-05-0.html</guid>
-      <category>글로벌</category>
-      <description>독일 여당이 태양광·풍력의 계통접속 용량을 제한하고 초과 전력을 현장에서 활용하는 개편 방향에 합의했다. 저장장치 사업에서는 신규 접속 확보와 기존 발전소 접속점 활용을 구분해 살펴야 한다.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>고려아연, 게르마늄 중간재 판매 준비</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-05-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-05-1.html</guid>
-      <category>희귀금속</category>
-      <description>고려아연이 기존 제련설비를 활용해 게르마늄 중간재 생산을 시작하고 2027년 판매를 준비한다. 고순도 이산화게르마늄 생산은 2028년 상반기로 계획돼 있어 제품별 공급 일정을 구분해야 한다.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>DNP 인바 특허소송 승소, 잽 항소</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-05-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-05-2.html</guid>
-      <category>산업재</category>
-      <description>DNP가 OLED 마스크용 인바를 둘러싼 유럽 특허소송에서 일부 승소했고 잽은 항소했다. 판결 대상은 특정 두께의 제품이며, 국내 마스크 업체의 조달에 미칠 영향은 소송 범위와 후속 판단을 살펴야 한다.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
