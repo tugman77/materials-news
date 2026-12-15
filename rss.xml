@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:16:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:08:45 +0900</lastBuildDate>
+    <item>
+      <title>브라질 희토류 사업, 설치허가 제동</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-16-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-16-0.html</guid>
+      <category>희귀금속</category>
+      <description>브라질 미나스제라이스주 감사기관이 희토류 사업의 환경허가 심사 중단을 요구했다. 기존 예비허가는 유지되며, 사업자들은 추가 검토 대응과 권한 다툼에 나섰다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>EU, 핵심원료 함유 스크랩 수출제한 추진</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-16-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-16-1.html</guid>
+      <category>글로벌</category>
+      <description>유럽연합 집행위원회가 핵심원료 공급 부족에 대응해 금속 스크랩의 역외 반출을 제한할 권한을 추진한다. 폐기물의 재사용 원료 인정 기준을 통일하고 전기·전자 폐기물 관리제도도 개편하는 구상이다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ReRAM 쓰기 잡음 활용한 칩 학습 실증</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-16-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-16-2.html</guid>
+      <category>반도체소재</category>
+      <description>프랑스 연구진이 ReRAM의 쓰기 편차를 학습에 이용하는 기술을 공개했다. 사전 학습한 모델을 칩에서 적응시키는 방식으로, 기존 연구 대비 저장 데이터와 메모리 쓰기 횟수를 줄였다.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>CMP 슬러리, 공급 중 입자 응집 감지 과제</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-15-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>로오딘이 청색 인광 소재의 수명·효율 개선에 관한 자체 비교평가 결과를 발표했다. 평가용 키트 공급에 이어 글로벌 패널사와 시제품 및 양산 적용을 협의하고 있다.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>미 인허가 개편, 전력망 투자절차 손질</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-06-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-06-0.html</guid>
-      <category>글로벌</category>
-      <description>미국이 에너지 인프라의 환경심사와 인허가 절차를 개편하는 법률을 마련했다. 데이터센터용 전력 인프라 비용을 해당 사업자가 부담하도록 하는 내용도 포함됐다.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ASP, 농축 실리콘 첫 상업규모 생산</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-06-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-06-1.html</guid>
-      <category>반도체소재</category>
-      <description>ASP아이소토프스가 농축 실리콘-28의 첫 상업 규모 배치 생산을 마쳤다. 웨이퍼 위에 박막을 형성해 농축도별 열전도 특성을 비교할 예정으로, 방열 성능 검증은 후속 과제로 남았다.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>코솔러스, 회수 흑연 정제 실증 추진</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-06-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-06-2.html</guid>
-      <category>산업재</category>
-      <description>코솔러스가 사용 후 배터리에서 회수한 흑연을 유도가열로 정제하는 기술을 CES 2027에서 소개한다. 실험실 검증을 마쳤으며, 제품 출시를 목표로 파일럿 실증과 고객사 평가를 진행하고 있다.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
