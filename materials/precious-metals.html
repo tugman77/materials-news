@@ -41,11 +41,11 @@ footer{margin-top:72px;padding:26px 0 40px;border-top:1px solid var(--line);font
 <label for="r">재료와 기판 사이 거리 <span id="rv"></span></label><input id="r" type="range" min="10" max="60" step="1" value="30">
 <label for="w">기판 지름 <span id="wv"></span></label><input id="w" type="range" min="1" max="8" step="1" value="4">
 <label for="s">셔터를 열기 전에 날아가는 양 <span id="sv"></span></label><input id="s" type="range" min="0" max="100" step="5" value="20" aria-describedby="sh"><small class="hint" id="sh">막을 입히는 동안 증발하는 양과 비교한 비율입니다. 녹이고 증발 속도가 안정될 때까지 기다리는 시간이 길수록 커집니다.</small>
-<label for="b">보트에 남는 양 <span id="bv"></span></label><input id="b" type="range" min="0" max="80" step="5" value="40" aria-describedby="bh"><small class="hint" id="bh">처음 넣은 양과 비교한 비율입니다. 녹은 금속이 보트 표면에 퍼져 붙기 때문에 꽤 많은 양이 남습니다.</small></div>
+<label for="b">보트에 남는 양 <span id="bv"></span></label><input id="b" type="range" min="0" max="5" step="0.1" value="0.4" aria-describedby="bh"><small class="hint" id="bh">녹은 금속이 보트 표면에 퍼져 붙어 남습니다. 막 두께와 관계없이 보트 크기에 따라 거의 일정하며, 큰 보트일수록 많이 남습니다.</small></div>
 <div class="out"><div aria-live="polite"><small id="mn"></small><strong id="g"></strong><p id="n"></p></div>
 <div class="bar" id="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <dl class="parts"><dt>기판에 붙는 양</dt><dd></dd><dt>챔버 벽 등 다른 곳에 붙는 양</dt><dd></dd><dt>셔터를 열기 전에 날아가는 양</dt><dd></dd><dt>보트에 남는 양</dt><dd></dd></dl>
-<p class="note">셔터 전 소모량(20%)과 보트에 남는 양(40%)의 처음 값은 예시입니다. 쓰는 장비의 기록에 맞춰 바꾸세요. 작은 증발원 바로 위에 기판을 둔 경우의 이론 계산이며, 보트 모양과 기판 회전에 따라 달라집니다.</p></div></section>
+<p class="note">셔터 전 소모량(20%)과 보트에 남는 양(0.4 g)의 처음 값은 예시입니다. 쓰는 장비의 기록에 맞춰 바꾸세요. 작은 증발원 바로 위에 기판을 둔 경우의 이론 계산이며, 보트 모양과 기판 회전에 따라 달라집니다.</p></div></section>
 
 <section><h2>귀금속 소식</h2><div class="read">
 <a class="big" href="https://www.thesignalkorea.co.kr/news/2026-11-25-2.html"><span class="tag">시그널코리아 해설<time datetime="2026-11-25">2026.11.25</time></span><h3>은 공급부족 6년째, 태양광은 사용량 줄인다</h3><p>올해 은 시장은 6년 연속 공급부족이 예상되지만 광산 생산량은 거의 늘지 않을 전망이다. 태양광의 은 사용 절감과 재활용 증가로 내년에는 공급초과로 돌아설 가능성도 제기된다.</p></a>
@@ -61,9 +61,9 @@ const M={Au:{n:'금',d:19.3},Ag:{n:'은',d:10.492},Pt:{n:'백금',d:21.37}};
 let k='Au';const $=i=>document.getElementById(i),f=x=>x>=100?x.toFixed(0):x>=1?x.toFixed(1):x>=.1?x.toFixed(2):x>0?x.toFixed(3):'0';
 // 작은 면 증발원(코사인 분포) 바로 위 기판.
 // 막을 입히는 동안 증발하는 양 = π × 밀도 × 거리² × 두께, 그중 원형 기판에 붙는 비율 = R² / (R² + 거리²)
-function go(){const m=M[k],v=i=>+$(i).value,t=v('t'),r=v('r'),R=v('w')*2.54/2,s=v('s')/100,b=v('b')/100;
-const open=Math.PI*m.d*r*r*t*1e-7,on=open*R*R/(R*R+r*r),pre=open*s,load=(open+pre)/(1-b),parts=[on,open-on,pre,load*b],one=Math.PI*.15*.15*.3*m.d;
-$('tv').textContent=t+' nm';$('rv').textContent=r+' cm';$('wv').textContent=v('w')+'인치';$('sv').textContent=v('s')+'%';$('bv').textContent=v('b')+'%';
+function go(){const m=M[k],v=i=>+$(i).value,t=v('t'),r=v('r'),R=v('w')*2.54/2,s=v('s')/100,b=v('b');
+const open=Math.PI*m.d*r*r*t*1e-7,on=open*R*R/(R*R+r*r),pre=open*s,load=open+pre+b,parts=[on,open-on,pre,b],one=Math.PI*.15*.15*.3*m.d;
+$('tv').textContent=t+' nm';$('rv').textContent=r+' cm';$('wv').textContent=v('w')+'인치';$('sv').textContent=v('s')+'%';$('bv').textContent=b.toFixed(1)+' g';
 $('mn').textContent=m.n+'('+k+')을 넣을 양';$('g').textContent='약 '+f(load)+' g';$('n').textContent='Ø3×3mm 펠릿으로 약 '+Math.ceil(load/one)+'알 (한 알 약 '+one.toFixed(2)+' g)';
 document.querySelectorAll('.bar i').forEach((e,i)=>{e.style.flex=parts[i]/load*100+' 0 0';e.style.display=parts[i]?'':'none'});document.querySelectorAll('.parts dd').forEach((e,i)=>e.textContent=f(parts[i])+' g ('+(parts[i]/load*100).toFixed(parts[i]/load<.1?1:0)+'%)')}
 document.querySelectorAll('.el button').forEach(b=>b.onclick=()=>{k=b.dataset.m;document.querySelectorAll('.el button').forEach(x=>x.setAttribute('aria-pressed',x===b));go()});document.querySelectorAll('.calc input').forEach(e=>e.oninput=go);go();
