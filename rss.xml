@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:03:49 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:17:53 +0900</lastBuildDate>
+    <item>
+      <title>imec, 3D NAND 30nm Z-피치 전하포획층 분리 기술 실증</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-17-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-17-0.html</guid>
+      <category>반도체소재</category>
+      <description>imec이 2026 IEDM에서 면적선택증착(ASD) 기반 전하포획층 분리와 에어갭 통합 기술을 발표했다. 30nm Z-피치 조건에서 프로그램 보존 손실을 90% 개선하는 성과를 확인했다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>국내 석화업계, 하드카본·실리콘 음극재·CNT 사업 본격화</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-17-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-17-1.html</guid>
+      <category>산업재</category>
+      <description>중국발 공급과잉으로 범용 석유화학 수익성이 떨어지자 국내 화학기업들이 배터리 소재로 전환을 가속하고 있다. 애경케미칼은 나트륨이온배터리용 하드카본 증산을, HS효성첨단소재는 실리콘 음극재 울산 공장을, 금호석유화학은 탄소나노튜브 도전재 사업화를 추진한다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>삼성SDI, 휴머노이드용 고출력 배터리 셀 두 모델 공급</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-17-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-17-2.html</guid>
+      <category>산업재</category>
+      <description>삼성SDI가 삼성전자 휴머노이드 로봇에 2170 원통형 배터리 두 종을 단계적으로 공급한다. 고성능형 50U에는 니켈 91% NCA 양극재와 실리콘 함량 10%대 SCN 음극재가 적용된다.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>브라질 희토류 사업, 설치허가 제동</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-16-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>구미국가산업단지 확장단지에 이차전지 소재공정지원센터가 문을 열었다. 양극재 제조부터 10Ah급 파우치셀 제작과 성능평가까지 지원한다.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>EU·네덜란드, 미 장비통제안에 우려</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-07-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-07-0.html</guid>
-      <category>글로벌</category>
-      <description>유럽연합 집행위원회와 네덜란드가 미국의 MATCH 법안에 우려를 전달했다. 반도체 제조장비의 대중국 수출을 추가로 제한할 수 있는 법안으로, 동맹 간 통제 방식이 쟁점이다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>타이요·imec, 500nm 재배선 실증</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-07-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-07-1.html</guid>
-      <category>반도체소재</category>
-      <description>타이요홀딩스와 imec이 감광성 절연재를 이용한 미세 재배선 공정을 평가했다. 최소 선폭 500nm 패턴과 공정 호환성을 확인했으며, 비아를 포함한 적층 구조와 신뢰성 검증을 이어간다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>로오딘, 청색 인광 수명 개선 공개</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-07-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-07-2.html</guid>
-      <category>산업재</category>
-      <description>로오딘이 청색 인광 소재의 수명·효율 개선에 관한 자체 비교평가 결과를 발표했다. 평가용 키트 공급에 이어 글로벌 패널사와 시제품 및 양산 적용을 협의하고 있다.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
