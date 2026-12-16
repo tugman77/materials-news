@@ -1446,7 +1446,8 @@ def generate_seo_files(date_key, now):
     article.html?date=..&id=.. 는 본문이 JS로만 그려져 크롤러에겐 빈 페이지다.
     순수 파일 생성(추가 API 호출 없음)."""
     static_pages = ["", "category.html", "search.html", "about.html",
-                    "advertising.html", "privacy.html", "terms.html"]
+                    "advertising.html", "privacy.html", "terms.html",
+                    "materials/precious-metals.html"]
     lastmod = now.strftime("%Y-%m-%d")
 
     try:
@@ -1514,6 +1515,13 @@ def generate_seo_files(date_key, now):
                 f'    <lastBuildDate>{now.strftime("%a, %d %b %Y %H:%M:%S %z")}</lastBuildDate>\n'
                 + "\n".join(rss_items) + "\n  </channel>\n</rss>\n")
     print(f"📡 rss.xml 저장 — 아이템 {len(rss_items)}개")
+
+    # ── 소재별 모음 페이지 갱신 (실패해도 발행은 계속) ──
+    try:
+        import 소재모음
+        소재모음.main()
+    except Exception as e:
+        print(f"⚠️ 소재별 모음 갱신 실패 — 발행은 계속: {str(e)[:120]}")
 
 
 def rebuild_archive_index():

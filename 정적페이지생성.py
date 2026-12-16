@@ -45,6 +45,7 @@ NAV = [
     ("category.html?cat=희귀금속", "희귀금속·광물"),
     ("category.html?cat=산업재", "산업재·화학"),
     ("category.html?cat=글로벌", "글로벌공급망"),
+    ("materials/precious-metals.html", "소재별 모음"),
 ]
 
 
@@ -146,6 +147,11 @@ def build_page(article: dict, idx: int, all_articles: list, date_key: str,
     sources_html = (
         f'      <div class="art-sources">{" | ".join(source_parts)}</div>'
         if source_parts else "")
+
+    # 소재별 모음 페이지가 있는 소재의 기사는 그 페이지로 잇는다
+    from 소재모음 import is_match
+    topic_link = (f'      <p style="margin:0 0 20px"><a href="{BASE}materials/precious-metals.html" style="color:#0057a8;font-weight:700">'
+                  '금·은·백금 수치와 필요량 계산, 관련 기사 모아 보기 →</a></p>\n') if is_match(title) else ""
 
     nav_html = "\n".join(
         f'        <a href="{BASE}{esc(href)}">{esc(label)}</a>' for href, label in NAV)
@@ -299,7 +305,7 @@ def build_page(article: dict, idx: int, all_articles: list, date_key: str,
         <span class="art-tag" style="background:{bg};color:{color};">#{esc(category)}</span>
       </div>
 
-      <a class="back-btn" href="{BASE}index.html">← 목록으로 돌아가기</a>
+{topic_link}      <a class="back-btn" href="{BASE}index.html">← 목록으로 돌아가기</a>
 
     </article>
   </div>
