@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>진공증착용 귀금속: 금·은·백금 수치와 필요량 계산 - 소재타임스</title>
-<meta name="description" content="진공증착용 금·은·백금의 녹는점, 밀도, Z-ratio를 한눈에 보고, 막 두께와 거리로 최소 필요량을 계산해 보세요. 귀금속 관련 뉴스와 해설도 함께 모았습니다.">
+<meta name="description" content="진공증착용 금·은·백금의 녹는점, 밀도, Z-ratio를 한눈에 보고, 셔터를 열기 전 소모량과 보트에 남는 양까지 넣어 필요량을 계산해 보세요. 귀금속 관련 뉴스와 해설도 함께 모았습니다.">
 <link rel="canonical" href="https://www.materialtimes.co.kr/materials/precious-metals.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="소재타임스"><meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="진공증착용 귀금속: 금·은·백금"><meta property="og:description" content="녹는점·밀도·Z-ratio와 필요량 계산, 귀금속 뉴스를 한곳에 모았습니다."><meta property="og:url" content="https://www.materialtimes.co.kr/materials/precious-metals.html">
@@ -17,9 +17,11 @@ header{background:var(--navy);color:#fff}header .w{display:flex;align-items:base
 .el .s{display:flex;justify-content:space-between;align-items:flex-start;font-size:15px;font-weight:700}.el strong{display:block;font-size:68px;line-height:1.05;font-weight:900;letter-spacing:-.04em}.el dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin-top:14px;font-size:15px}.el dd{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
 .src{margin-top:10px;font-size:13px;color:var(--sub)}
 section{margin-top:64px}h2{font-size:27px;font-weight:900;letter-spacing:-.025em;line-height:1.35}.lead{color:var(--sub);margin-top:6px}
-.calc{display:grid;grid-template-columns:1fr 1fr;gap:44px;background:var(--navy);color:#fff;border-radius:8px;padding:38px 40px;align-items:center}.calc .lead{color:#b9c5d6}
-.calc label{display:block;margin-top:20px;font-size:15px}.calc label span{float:right;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}.calc input{width:100%;height:34px;accent-color:#ffcf4a}
-.out{border-left:1px solid #3a4c68;padding-left:44px}.out small{font-size:15px;color:#b9c5d6}.out strong{display:block;font-size:clamp(46px,7vw,72px);line-height:1.15;font-weight:900;color:#ffcf4a;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.out p{font-size:17px}.out .note{margin-top:16px;font-size:14px;color:#b9c5d6}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:44px;background:var(--navy);color:#fff;border-radius:8px;padding:38px 40px;align-items:start}.calc .lead{color:#b9c5d6}
+.calc label{display:block;margin-top:20px;font-size:15px}.calc label span{float:right;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}.calc .hint{display:block;font-size:13px;line-height:1.55;color:#b9c5d6}.calc input{width:100%;height:34px;accent-color:#ffcf4a}
+.out{border-left:1px solid #3a4c68;padding-left:44px}.out small{font-size:15px;color:#b9c5d6}.out strong{display:block;font-size:clamp(46px,7vw,72px);line-height:1.15;font-weight:900;color:#ffcf4a;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.out p{font-size:17px}.bar{display:flex;gap:2px;height:26px;margin:22px 0 14px;border-radius:4px;overflow:hidden}.bar i{display:block;min-width:3px}.bar i:nth-child(1),.parts dt:nth-of-type(1)::before{background:#ffcf4a}.bar i:nth-child(2),.parts dt:nth-of-type(2)::before{background:#7fa6dd}.bar i:nth-child(3),.parts dt:nth-of-type(3)::before{background:#e58f5a}.bar i:nth-child(4),.parts dt:nth-of-type(4)::before{background:#66758c}
+.parts{display:grid;grid-template-columns:1fr auto;gap:7px 16px;font-size:16px}.parts dt::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:9px}.parts dd{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.out .note{margin-top:16px;font-size:14px;color:#b9c5d6}
 .read{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;margin-top:22px}.read .big{border-top:4px solid var(--navy);padding-top:18px}.read .big h3{font-size:29px;line-height:1.36;font-weight:900;letter-spacing:-.03em;margin:6px 0 10px}.tag{font-size:13px;font-weight:700;color:var(--link)}.read li{list-style:none;border-top:1px solid var(--line);padding:14px 0}.read ul{padding:0}.read li h3{font-size:17px;line-height:1.5;font-weight:700}.read time{font-size:13px;color:var(--sub);margin-left:8px;font-weight:400}.read a:hover h3{color:var(--link)}
 .dict{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:26px;padding:22px 26px;background:var(--soft);border-radius:6px}.dict h3{font-size:19px}.dict span:last-child{color:var(--link);font-weight:700;white-space:nowrap}
 footer{margin-top:72px;padding:26px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
@@ -34,10 +36,16 @@ footer{margin-top:72px;padding:26px 0 40px;border-top:1px solid var(--line);font
 <button data-m="Pt" aria-pressed="false"><span class="s">백금<i style="font-style:normal">Platinum</i></span><strong>Pt</strong><dl><dt>녹는점</dt><dd>1,768°C</dd><dt>밀도</dt><dd>21.37 g/cm³</dd><dt>Z-ratio</dt><dd>0.245</dd></dl></button>
 </div><p class="src" style="font-size:13px;max-width:none">Z-ratio는 두께 측정기(QCM)에 넣는 값입니다. 밀도와 Z-ratio: Caltech MMRC 「Table density and Z-ratio Values」(2016). 녹는점: 국제 온도 눈금(ITS-90) 값을 반올림.</p></div>
 
-<section class="calc"><div><h2>얼마나 필요할까요?</h2><p class="lead">막 두께와 거리를 움직여 보세요. 금속은 위에서 고릅니다.</p>
+<section class="calc"><div><h2>보트에 얼마나 넣어야 할까요?</h2><p class="lead">증발한 금속은 기판에만 붙지 않습니다. 셔터를 열기 전에 날아가는 양과 보트에 남는 양까지 넣어 계산합니다.</p>
 <label for="t">막 두께 <span id="tv"></span></label><input id="t" type="range" min="10" max="500" step="10" value="100">
-<label for="r">재료와 기판 사이 거리 <span id="rv"></span></label><input id="r" type="range" min="10" max="60" step="1" value="30"></div>
-<div class="out" aria-live="polite"><small id="mn"></small><strong id="g"></strong><p id="n"></p><p class="note">기판이 증발원 바로 위에 있을 때의 이론값입니다. 보트에 남는 양과 장비 차이가 있어 실제로는 더 필요합니다.</p></div></section>
+<label for="r">재료와 기판 사이 거리 <span id="rv"></span></label><input id="r" type="range" min="10" max="60" step="1" value="30">
+<label for="w">기판 지름 <span id="wv"></span></label><input id="w" type="range" min="1" max="8" step="1" value="4">
+<label for="s">셔터를 열기 전에 날아가는 양 <span id="sv"></span></label><input id="s" type="range" min="0" max="100" step="5" value="20" aria-describedby="sh"><small class="hint" id="sh">막을 입히는 동안 증발하는 양과 비교한 비율입니다. 녹이고 증발 속도가 안정될 때까지 기다리는 시간이 길수록 커집니다.</small>
+<label for="b">보트에 남는 양 <span id="bv"></span></label><input id="b" type="range" min="0" max="60" step="5" value="20" aria-describedby="bh"><small class="hint" id="bh">처음 넣은 양과 비교한 비율입니다.</small></div>
+<div class="out"><div aria-live="polite"><small id="mn"></small><strong id="g"></strong><p id="n"></p></div>
+<div class="bar" id="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<dl class="parts"><dt>기판에 붙는 양</dt><dd></dd><dt>챔버 벽 등 다른 곳에 붙는 양</dt><dd></dd><dt>셔터를 열기 전에 날아가는 양</dt><dd></dd><dt>보트에 남는 양</dt><dd></dd></dl>
+<p class="note">셔터 전 소모량과 보트에 남는 양의 처음 값(20%)은 예시입니다. 쓰는 장비의 기록에 맞춰 바꾸세요. 작은 증발원 바로 위에 기판을 둔 경우의 이론 계산이며, 보트 모양과 기판 회전에 따라 달라집니다.</p></div></section>
 
 <section><h2>귀금속 소식</h2><div class="read">
 <a class="big" href="https://www.thesignalkorea.co.kr/news/2026-11-25-2.html"><span class="tag">시그널코리아 해설<time datetime="2026-11-25">2026.11.25</time></span><h3>은 공급부족 6년째, 태양광은 사용량 줄인다</h3><p>올해 은 시장은 6년 연속 공급부족이 예상되지만 광산 생산량은 거의 늘지 않을 전망이다. 태양광의 은 사용 절감과 재활용 증가로 내년에는 공급초과로 돌아설 가능성도 제기된다.</p></a>
@@ -50,9 +58,13 @@ footer{margin-top:72px;padding:26px 0 40px;border-top:1px solid var(--line);font
 </main><footer><div class="w">© 2026 소재타임스 · <a href="../about.html">회사소개</a> · <a href="../privacy.html">개인정보처리방침</a> · <a href="../terms.html">이용약관</a></div></footer>
 <script>
 const M={Au:{n:'금',d:19.3},Ag:{n:'은',d:10.492},Pt:{n:'백금',d:21.37}};
-let k='Au';const $=i=>document.getElementById(i),f=x=>x>=100?x.toFixed(0):x>=1?x.toFixed(1):x>=.1?x.toFixed(2):x.toFixed(3);
-// 바로 위 기판, 작은 면 증발원: 질량 = π × 밀도 × 거리² × 두께
-function go(){const m=M[k],t=+$('t').value,r=+$('r').value,g=Math.PI*m.d*r*r*t*1e-7,one=Math.PI*.15*.15*.3*m.d;
-$('tv').textContent=t+' nm';$('rv').textContent=r+' cm';$('mn').textContent=m.n+'('+k+') 최소 필요량';$('g').textContent='약 '+f(g)+' g';$('n').textContent='Ø3×3mm 펠릿으로 약 '+Math.ceil(g/one)+'알 (한 알 약 '+one.toFixed(2)+' g)'}
-document.querySelectorAll('.el button').forEach(b=>b.onclick=()=>{k=b.dataset.m;document.querySelectorAll('.el button').forEach(x=>x.setAttribute('aria-pressed',x===b));go()});$('t').oninput=$('r').oninput=go;go();
+let k='Au';const $=i=>document.getElementById(i),f=x=>x>=100?x.toFixed(0):x>=1?x.toFixed(1):x>=.1?x.toFixed(2):x>0?x.toFixed(3):'0';
+// 작은 면 증발원(코사인 분포) 바로 위 기판.
+// 막을 입히는 동안 증발하는 양 = π × 밀도 × 거리² × 두께, 그중 원형 기판에 붙는 비율 = R² / (R² + 거리²)
+function go(){const m=M[k],v=i=>+$(i).value,t=v('t'),r=v('r'),R=v('w')*2.54/2,s=v('s')/100,b=v('b')/100;
+const open=Math.PI*m.d*r*r*t*1e-7,on=open*R*R/(R*R+r*r),pre=open*s,load=(open+pre)/(1-b),parts=[on,open-on,pre,load*b],one=Math.PI*.15*.15*.3*m.d;
+$('tv').textContent=t+' nm';$('rv').textContent=r+' cm';$('wv').textContent=v('w')+'인치';$('sv').textContent=v('s')+'%';$('bv').textContent=v('b')+'%';
+$('mn').textContent=m.n+'('+k+')을 넣을 양';$('g').textContent='약 '+f(load)+' g';$('n').textContent='Ø3×3mm 펠릿으로 약 '+Math.ceil(load/one)+'알 (한 알 약 '+one.toFixed(2)+' g)';
+document.querySelectorAll('.bar i').forEach((e,i)=>{e.style.flex=parts[i]/load*100+' 0 0';e.style.display=parts[i]?'':'none'});document.querySelectorAll('.parts dd').forEach((e,i)=>e.textContent=f(parts[i])+' g ('+(parts[i]/load*100).toFixed(parts[i]/load<.1?1:0)+'%)')}
+document.querySelectorAll('.el button').forEach(b=>b.onclick=()=>{k=b.dataset.m;document.querySelectorAll('.el button').forEach(x=>x.setAttribute('aria-pressed',x===b));go()});document.querySelectorAll('.calc input').forEach(e=>e.oninput=go);go();
 </script></body></html>
