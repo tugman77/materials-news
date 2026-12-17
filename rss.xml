@@ -6,7 +6,23 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:17:53 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:19:14 +0900</lastBuildDate>
+    <item>
+      <title>EU 산업가속화법, 한국 소재·부품에 역내생산 요건 부과</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-18-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-18-0.html</guid>
+      <category>글로벌</category>
+      <description>EU가 추진하는 산업가속화법 수정안에서 한국·일본산 자동차 부품의 우대 적용이 제외될 가능성이 커졌다. 배터리 셀·양극재 등 소재까지 역내 생산 요건이 단계적으로 확대될 경우 국내 소재 공급망에 새로운 비관세장벽이 형성될 전망이다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>High-NA EUV 스티칭 과제, Albany 소재·공정 생태계로 대응</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-18-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-18-1.html</guid>
+      <category>반도체소재</category>
+      <description>하이-NA EUV 노광 장비는 하프필드 스티칭 공정 과제를 안고 있으며 레지스트·마스크·계측 등 소재·공정 전반의 협력 없이는 양산 전환이 어렵다는 평가가 나온다. 뉴욕 올버니에 ASML 하이-NA 장비를 중심으로 IBM·라피더스·마이크론이 참여하는 100억 달러 규모 공동 개발 생태계가 구축 중이다.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>imec, 3D NAND 30nm Z-피치 전하포획층 분리 기술 실증</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-17-0.html</link>
@@ -229,22 +245,6 @@
       <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-08-0.html</guid>
       <category>글로벌</category>
       <description>유럽연합은 전기차 배터리에 재생원료 최소 함량 기준을 적용할 예정이다. BMW는 기계적으로 회수한 소재를 시험용 셀 생산에 다시 투입하고 있다.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>후지필름, 필름형 절연재에 7㎛ 비아</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-08-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-08-1.html</guid>
-      <category>반도체소재</category>
-      <description>후지필름이 첨단 패키징용 감광성 폴리이미드 필름의 시료 생산을 시작했다. 회사는 10㎛ 두께의 필름에서 직경 7㎛ 비아를 구현했다.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>구미, 양극재 공정·셀 평가센터 개소</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-08-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-08-2.html</guid>
-      <category>산업재</category>
-      <description>구미국가산업단지 확장단지에 이차전지 소재공정지원센터가 문을 열었다. 양극재 제조부터 10Ah급 파우치셀 제작과 성능평가까지 지원한다.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
