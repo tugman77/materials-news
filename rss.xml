@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:19:14 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:16:08 +0900</lastBuildDate>
+    <item>
+      <title>앨버타, 염수 광물 로열티 면제 추진</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-19-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-19-0.html</guid>
+      <category>글로벌</category>
+      <description>캐나다 앨버타주가 신규 염수 광물 생산에 초기 2년간 로열티를 면제하는 방안을 내놨다. 이후 단계적으로 요율을 높이는 구조로, 사업 초기 부담과 장기 납부 조건이 달라진다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>스프롯·옐로케이크, 우라늄 펀드 통합 협상</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-19-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-19-1.html</guid>
+      <category>희귀금속</category>
+      <description>스프롯과 옐로케이크가 실물 우라늄 투자기구 통합을 협의하고 있다. 합산 보유량은 산화우라늄 1억600만파운드지만, 기존 재고의 이전이 곧바로 신규 원료 구매를 뜻하지는 않는다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>에스엔디스플레이, XR 발광소재 과제 선정</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-19-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-19-2.html</guid>
+      <category>산업재</category>
+      <description>에스엔디스플레이가 페로브스카이트와 청색 OLED를 결합하는 국책과제를 주관한다. 색변환층과 자발광층을 함께 개발하고, 기존 OLED 생산 기반을 활용하는 초고해상도 디스플레이 공정을 추진한다.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>EU 산업가속화법, 한국 소재·부품에 역내생산 요건 부과</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-18-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌</category>
       <description>태양광 지지구조물의 내식성과 안전성을 인증하고 입찰에 반영하자는 요구가 국회 토론회에서 나왔다. 정부는 시공기준 보완을 추진하되 원산지 가점에는 통상 마찰 가능성을 제기했다.</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>데카·니콘, 칩렛 위치 맞춰 배선 보정</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-09-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-09-1.html</guid>
-      <category>산업재</category>
-      <description>데카와 니콘이 칩렛 위치에 맞춰 배선 패턴을 수정하는 기술의 결합을 검토한다. 적응형 패터닝을 디지털 노광 시스템에 통합하는 구상으로, 실제 적용에는 별도의 라이선스 계약이 필요하다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>웨이퍼 검사, 연마 뒤 결함·뒷면까지</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-09-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-09-2.html</guid>
-      <category>산업재</category>
-      <description>반도체 전공정 검사에서 연마 후 결함과 웨이퍼 전체의 이상 분포, 가장자리·뒷면 상태를 함께 살피는 접근이 제시됐다. 검사 민감도뿐 아니라 오검출과 처리속도를 공정별로 조정하는 것이 핵심이다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>EU 재생원료 기준 앞두고 BMW 실증</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-08-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-08-0.html</guid>
-      <category>글로벌</category>
-      <description>유럽연합은 전기차 배터리에 재생원료 최소 함량 기준을 적용할 예정이다. BMW는 기계적으로 회수한 소재를 시험용 셀 생산에 다시 투입하고 있다.</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
