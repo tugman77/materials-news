@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:16:08 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:12:31 +0900</lastBuildDate>
+    <item>
+      <title>미, AI 우회공급 관련 47개 대상 통제</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-20-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-20-0.html</guid>
+      <category>글로벌</category>
+      <description>미국이 첨단 AI 반도체 우회 공급 위험 등을 이유로 한국 기업을 포함한 47개 대상을 수출통제 명단에 추가했다. 일부 대상에는 해외 생산 제품까지 통제하는 각주 4 규제가 적용됐다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>CEA-Leti, GaN 소자 웨이퍼 접합</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-20-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-20-1.html</guid>
+      <category>반도체소재</category>
+      <description>CEA-Leti가 활성 GaN RF 소자를 300mm BiCMOS 웨이퍼에 하이브리드 본딩하고 고주파 성능 유지를 확인했다. 금을 사용하지 않는 공정과 미세 구리 접속을 적용한 개념검증이다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>마그라테아, 마그네슘 실증설비 발주</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-20-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-20-2.html</guid>
+      <category>희귀금속</category>
+      <description>마그라테아가 유타주 마그네슘 실증공장의 주요 설비 조달에 착수했다. 기본설계를 마치고 2027년 초 착공을 준비하며, 실증공장 운전자료를 확보해 대규모 생산시설로 확장할 계획이다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>앨버타, 염수 광물 로열티 면제 추진</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-19-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌</category>
       <description>EU 집행위원회가 상대국의 무역보복에 신속히 대응하는 ReadyEU 입법안을 제시했다. 회원국 사전 동의 없이 관세·수입쿼터 등을 발동하는 절차가 핵심이며, 아직 시행이 확정된 제도는 아니다.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>비컨, 희토류 이득재료로 광회로 집적</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-10-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-10-1.html</guid>
-      <category>반도체소재</category>
-      <description>비컨 포토닉스가 희토류 광학 이득재료를 실리콘 포토닉스 회로에 통합하는 플랫폼을 공개했다. 초기 상업 생산으로 전환 중이며, 투자 유치액은 2000만 달러다.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>나노입자 첨가로 리튬 보호막 개선</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-10-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-10-2.html</guid>
-      <category>산업재</category>
-      <description>텔아비브대·와이즈만연구소 연구진이 전해액 첨가물로 리튬 표면 보호막을 강화하는 방법을 제시했다. 여러 전지 조합에서 수명 개선을 보고했지만 상용 크기 셀로의 확장성은 확인이 필요하다.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>태양광 구조물 인증·입찰기준 개편 논의</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-09-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-09-0.html</guid>
-      <category>글로벌</category>
-      <description>태양광 지지구조물의 내식성과 안전성을 인증하고 입찰에 반영하자는 요구가 국회 토론회에서 나왔다. 정부는 시공기준 보완을 추진하되 원산지 가점에는 통상 마찰 가능성을 제기했다.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
