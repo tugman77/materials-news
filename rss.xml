@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:12:31 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:14:58 +0900</lastBuildDate>
+    <item>
+      <title>마이크론, 뉴욕 HBM 패키징에 250억 달러</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-21-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-21-0.html</guid>
+      <category>반도체소재</category>
+      <description>마이크론이 뉴욕주 마시에 HBM 첨단 패키징 거점을 조성한다. 기존 클린룸을 활용한 시험생산과 신규 시설 건설을 추진하고, 울프스피드와 소재·소자 공동개발도 진행한다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>LG전자, 에어로카본으로 본체 경량화</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-21-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-21-1.html</guid>
+      <category>산업재</category>
+      <description>LG전자가 에어로카본 소재와 내부 구조 재설계를 적용한 그램 프로 신제품을 공개한다. 회사는 16형 모델의 무게를 990g으로 줄였으며, 소재의 비강성과 부품 경량화를 함께 활용했다고 설명했다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>KAIST, 알터자성 소재 후보 8종 발굴</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-21-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-21-2.html</guid>
+      <category>반도체소재</category>
+      <description>KAIST 연구진이 생성형 AI와 후보 선별 AI, 물리 계산을 결합해 알터자성체 후보 8종을 찾았다. 합성·소자 실증에 앞선 계산 연구로, 일부 후보에서 큰 스핀 분리 특성을 확인했다.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>미, AI 우회공급 관련 47개 대상 통제</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-20-0.html</link>
@@ -222,30 +246,6 @@
       <category>반도체소재</category>
       <description>휴스턴대 연구진이 실리콘 웨이퍼 위에서 만든 고분자 박막을 분리한 뒤 입체 구조로 바꾸는 공정을 개발했다. 곡면 반사체를 제작해 빛을 모으고 방향을 조절하는 기능을 시연했다.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>솔라라, 미국 리튬 탐사자산 인수</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-11-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-11-1.html</guid>
-      <category>희귀금속</category>
-      <description>솔라라 미네랄스가 문릿 리소시스 인수 계약을 맺고 미국 리튬 탐사사업을 확보한다. 두 사업지는 아직 시추 전 단계로, 회사는 자금조달과 탐사를 병행할 계획이다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>건설용 철강, 내년 수요 1~5% 증가 전망</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-11-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-11-2.html</guid>
-      <category>산업재</category>
-      <description>한국건설산업연구원이 2027년 건설용 철강수요의 완만한 증가를 전망했다. 주택 부진이 회복을 제한하는 가운데 데이터센터는 판재류 중심의 별도 수요처로 분석됐다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>EU, 무역보복 대응 신속 집행안 추진</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-10-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-10-0.html</guid>
-      <category>글로벌</category>
-      <description>EU 집행위원회가 상대국의 무역보복에 신속히 대응하는 ReadyEU 입법안을 제시했다. 회원국 사전 동의 없이 관세·수입쿼터 등을 발동하는 절차가 핵심이며, 아직 시행이 확정된 제도는 아니다.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
