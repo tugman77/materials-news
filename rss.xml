@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:14:58 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:12:53 +0900</lastBuildDate>
+    <item>
+      <title>중국, 갈륨 대미 수출 재개…허가제 유지</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-22-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-22-0.html</guid>
+      <category>글로벌</category>
+      <description>중국이 지난해가 아닌 지난 11월 미국에 갈륨 505㎏을 수출한 것으로 집계됐다. 대미 수출 제한의 한시 유예 속에 나온 선적으로, 수출허가제는 유지된다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>인피니언·레조낙, 200㎜ SiC 공급 계약</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-22-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-22-1.html</guid>
+      <category>반도체소재</category>
+      <description>인피니언과 레조낙이 200㎜ SiC 에피택셜 소재의 다년 공급 계약을 체결했다. 인피니언의 웨이퍼 대구경 전환과 공급처 다변화를 지원하는 계약이다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>신화인터텍, 초박형 OLED 편광필름 출시 예고</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-22-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-22-2.html</guid>
+      <category>산업재</category>
+      <description>신화인터텍이 허드슨첨단소재코리아와 개발 중인 OLED용 액정형 편광필름을 2027년 상반기 출시한다. 기존 대비 두께를 20% 줄였으며 코팅·합지를 담당한다.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>마이크론, 뉴욕 HBM 패키징에 250억 달러</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-21-0.html</link>
@@ -222,30 +246,6 @@
       <category>반도체소재</category>
       <description>두산이 SK실트론 인수 완료에 앞서 전담 조직을 통해 웨이퍼 사업개발과 연구기획을 추진한다. 기존 동박적층판·반도체 테스트 사업에 웨이퍼 제조를 연결하는 구상이다.</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인도 반도체 지원, 소재·장비까지 확대</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-12-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-12-1.html</guid>
-      <category>글로벌</category>
-      <description>인도 반도체 미션 2단계가 설계·생산뿐 아니라 소재와 장비를 지원 범위에 포함했다. 해외 전문지 기고는 특수가스·화학제품의 수입 의존과 국내 지식재산 확보를 실행 과제로 짚었다.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>창원 극한소재 실증시설, 2029년 완공 목표</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-12-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-12-2.html</guid>
-      <category>산업재</category>
-      <description>과기정통부와 한국재료연구원이 창원에서 극한소재 실증연구시설 건설에 들어갔다. 초고온·극저온 등의 환경에서 전략소재와 부품을 검증하고, 완공 후 산업계와 연구자에게 개방한다.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>휴스턴대, 웨이퍼 위 박막 입체화</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-11-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-11-0.html</guid>
-      <category>반도체소재</category>
-      <description>휴스턴대 연구진이 실리콘 웨이퍼 위에서 만든 고분자 박막을 분리한 뒤 입체 구조로 바꾸는 공정을 개발했다. 곡면 반사체를 제작해 빛을 모으고 방향을 조절하는 기능을 시연했다.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
