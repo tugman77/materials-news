@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:12:53 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:18:09 +0900</lastBuildDate>
+    <item>
+      <title>미 칩통제 법안, 동맹 장비규제까지</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-23-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-23-0.html</guid>
+      <category>글로벌</category>
+      <description>미 의회가 첨단 AI 칩과 제조장비의 수출통제를 강화하는 법안을 대통령에게 송부했다고 연합뉴스 등이 보도했다. 동맹국의 장비 통제를 연계하는 조항에 유럽과 일본이 반발하고 있다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>아브라실버, 저품위 은광 처리 확대안</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-23-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-23-1.html</guid>
+      <category>희귀금속</category>
+      <description>아브라실버가 아르헨티나 디아블리요스 사업에 저품위 광석 처리시설을 추가하는 경제성 평가를 공개했다. 은 환산 생산량은 늘지만 회수율과 금속 가격에 따라 확장안의 경제성이 달라진다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>테사·트럼프, 셀 절연테이프 제거 개발</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-23-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-23-2.html</guid>
+      <category>산업재</category>
+      <description>테사와 트럼프가 셀의 절연 접착테이프를 선택적으로 제거하는 레이저 공정을 개발하고 있다. 초기 고객 시험은 진행됐지만 불량 감소 수치와 양산 적용 시점은 공개되지 않았다.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>중국, 갈륨 대미 수출 재개…허가제 유지</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-22-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌</category>
       <description>미국의 배터리 국가안보 조사에 전극재·전해액과 전력변환·제어장치가 포함됐다. 추가 관세와 수입 제한 여부는 확정되지 않았으며, 현지 생산기업도 소재·부품 조달 구조에 따라 영향을 받을 수 있다.</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>소이텍, 첨단 기판 공급·통합 과제 제시</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-13-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-13-1.html</guid>
-      <category>반도체소재</category>
-      <description>소이텍 제품책임자가 첨단 기판의 사업화 조건으로 공급량·가격·패키지 통합을 제시했다. 서로 다른 기판을 함께 사용하는 설계가 늘면서 소재와 접합 공정의 사전 검증이 중요하다는 설명이다.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>EU, 캐나다 희토류 사업 전략 지정</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-13-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-13-2.html</guid>
-      <category>글로벌</category>
-      <description>캐나다 위치다 희토류 사업이 EU 핵심원자재법상 전략 프로젝트로 선정됐다. 영구자석 공급망 다변화를 위한 조치로, 별도 가격지원 구상은 예산 승인 등의 조건이 남아 있다.</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>두산, 실트론 인수 앞두고 웨이퍼 통합 준비</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-12-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-12-0.html</guid>
-      <category>반도체소재</category>
-      <description>두산이 SK실트론 인수 완료에 앞서 전담 조직을 통해 웨이퍼 사업개발과 연구기획을 추진한다. 기존 동박적층판·반도체 테스트 사업에 웨이퍼 제조를 연결하는 구상이다.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
