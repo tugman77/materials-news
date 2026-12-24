@@ -6,13 +6,13 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:14:50 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:16:43 +0900</lastBuildDate>
     <item>
-      <title>도레이·AEMC, 대만 폴리이미드 합작</title>
+      <title>도레이·AEMC, 대만서 폴리이미드 소재 합작법인 설립</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-24-0.html</link>
       <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-24-0.html</guid>
       <category>반도체소재</category>
-      <description>도레이와 AEMC가 대만에서 반도체 공정용 폴리이미드를 생산·판매할 합작법인을 설립하기로 했다. 소재 설계와 현지 제조·고객 지원을 결합해 개발 대응과 공급 기반을 강화한다.</description>
+      <description>도레이(Toray)가 대만 반도체 소재 전문업체 AEMC와 합작해 폴리이미드 코팅 소재 현지 생산·판매 법인을 설립한다. 도레이가 51% 지분을 보유하며, 차세대 반도체 공정용 고성능 소재 공급망을 대만에 구축하는 것이 목적이다.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
@@ -21,14 +21,6 @@
       <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-24-1.html</guid>
       <category>글로벌</category>
       <description>중국이 미국의 반도체 수출통제 강화에 맞서 희토류 수출 전면 금지를 포함한 대규모 보복 조치를 검토 중이다. 중국산 희토류가 포함된 해외 반도체 제조장비까지 규제 대상에 넣는 방안도 논의되고 있어 글로벌 소재 공급망에 파장이 예상된다.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>도레이·AEMC, 대만서 폴리이미드 소재 합작법인 설립</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-24-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-24-2.html</guid>
-      <category>반도체소재</category>
-      <description>도레이(Toray)가 대만 반도체 소재 전문업체 AEMC와 합작해 폴리이미드 코팅 소재 현지 생산·판매 법인을 설립한다. 도레이가 51% 지분을 보유하며, 차세대 반도체 공정용 고성능 소재 공급망을 대만에 구축하는 것이 목적이다.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
@@ -245,6 +237,14 @@
       <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-14-0.html</guid>
       <category>산업재</category>
       <description>에스티영원이 AI 데이터센터용 나노 냉각소재와 냉각수 분배장치 개발을 추진한다. 분리막 설비에서 확보한 가공·유체 제어 기술을 열관리 소재와 부품으로 확장하는 사업이다.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>실리콘 광도파로, 곡선 형상 검증 확대</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-14-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-14-1.html</guid>
+      <category>반도체소재</category>
+      <description>실리콘 포토닉스 검증에서 광도파로의 폭과 곡률, 경로 길이를 확인하는 기술이 확대되고 있다. 최종 배치 데이터에서 곡선 구조를 인식하고 설계 모델과 비교하는 방식이다.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
