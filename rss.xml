@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:16:43 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:16:45 +0900</lastBuildDate>
+    <item>
+      <title>미중 무역휴전 7월까지 연장…반도체법 거부권 변수</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-25-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-25-0.html</guid>
+      <category>글로벌</category>
+      <description>미국과 중국이 내년 1월 10일 만료 예정이던 무역 휴전을 7월 10일까지 6개월 더 연장하기로 합의했다. 미 의회가 대중 반도체 수출통제 강화 법안을 초당적으로 통과시킨 직후 나온 결정으로, 트럼프 대통령의 거부권 행사 여부가 남은 변수다.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>앵글로 로스 브론세스 구리광산 15영업일 조업중단</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-25-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-25-1.html</guid>
+      <category>희귀금속</category>
+      <description>앵글로 아메리칸(Anglo American)의 칠레 로스 브론세스(Los Bronces) 구리광산이 황산 광산수 유출 사고로 24일부터 15 영업일간 조업중단 명령을 받았다. 광산 관리자 2명에 대한 형사 고발도 제기됐다.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>큐니티, 대만 반도체 소재 거점 확대</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-25-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-25-2.html</guid>
+      <category>반도체소재</category>
+      <description>큐니티가 대만 신주과학단지의 기존 시설 인수에 3800만 달러를 투자한다. 전공정·후공정 소재의 공동 개발과 고객 인증을 지원하며, 인수 시설은 2028년 하반기 가동할 계획이다.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>도레이·AEMC, 대만서 폴리이미드 소재 합작법인 설립</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-24-0.html</link>
@@ -222,30 +246,6 @@
       <category>산업재</category>
       <description>솔룸신소재가 10㎛급 스테인리스 포일 양산 기술로 국무총리표창을 받았다. 지름이 다른 롤을 사용하는 독자 압연 기술을 바탕으로 전고체전지와 정밀 전자기기용 소재를 개발하고 있다.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>도시광산, 핵심광물 확보 대안 제시</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-15-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-15-2.html</guid>
-      <category>희귀금속</category>
-      <description>인시아드 연구진이 핵심광물 부족에 대응하려면 소재 사용량 절감과 함께 폐제품 회수·재활용 투자가 필요하다고 분석했다. 자원 부족이 심할 때는 소재 절감이 오히려 신규 원료 소비를 늘릴 수 있다는 지적이다.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>에스티영원, 나노 냉각소재 개발 추진</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-14-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-14-0.html</guid>
-      <category>산업재</category>
-      <description>에스티영원이 AI 데이터센터용 나노 냉각소재와 냉각수 분배장치 개발을 추진한다. 분리막 설비에서 확보한 가공·유체 제어 기술을 열관리 소재와 부품으로 확장하는 사업이다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>실리콘 광도파로, 곡선 형상 검증 확대</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-14-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-14-1.html</guid>
-      <category>반도체소재</category>
-      <description>실리콘 포토닉스 검증에서 광도파로의 폭과 곡률, 경로 길이를 확인하는 기술이 확대되고 있다. 최종 배치 데이터에서 곡선 구조를 인식하고 설계 모델과 비교하는 방식이다.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
