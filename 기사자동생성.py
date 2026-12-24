@@ -188,27 +188,38 @@ def deduplicate_rss(items: list) -> list:
         print(f"   → RSS 중복 {removed}건 제거 (남은 {len(result)}건)")
     return result
 
+SAME_EVENT_TITLE_SIM = 0.25  # 하루 안 기사 937쌍 실측(2026-12-24): 무관한 기사 최고 0.17, 같은 사건 0.54
+
+
+def _source_urls(article: dict) -> set:
+    return {(l.get("url") or "").split("?")[0].rstrip("/")
+            for l in article.get("source_links") or [] if l.get("url")}
+
+
+def same_event_reason(a: dict, b: dict) -> str:
+    """같은 날 두 기사가 같은 사건이면 이유, 아니면 빈 문자열.
+    제목 70% 기준만으로는 '도레이·AEMC 합작' 두 건이 함께 나갔다(2026-12-24, 보충 생성).
+    출처 주소가 겹치거나, 기호를 뺀 제목 2-gram 유사도가 기준 이상이면 같은 사건으로 본다."""
+    if _source_urls(a) & _source_urls(b):
+        return "같은 출처"
+    t1, t2 = ("".join(re.findall(r"[0-9A-Za-z가-힣]+", x.get("title", ""))) for x in (a, b))
+    sim = title_similarity(t1, t2)
+    return f"제목 유사도 {int(sim * 100)}%" if sim >= SAME_EVENT_TITLE_SIM else ""
+
+
 def deduplicate_articles(articles: list) -> list:
-    """생성된 기사 중 제목 유사도 70% 이상인 중복 제거. 먼저 나온 것을 유지."""
-    seen_titles: list = []
+    """생성된 기사 중 같은 사건을 다룬 기사 제거. 먼저 나온 것을 유지."""
     result = []
-    removed = 0
     for article in articles:
-        title = article.get("title", "")
-        is_dup = False
-        for st in seen_titles:
-            sim = title_similarity(title, st)
-            if sim >= 0.70:
-                print(f"🚫 중복 기사 제거: '{title}' (유사도 {int(sim*100)}%, 유지: '{st}')")
-                is_dup = True
-                removed += 1
+        for kept in result:
+            why = same_event_reason(article, kept)
+            if why:
+                print(f"🚫 중복 기사 제거: '{article.get('title', '')}' ({why}, 유지: '{kept.get('title', '')}')")
                 break
-        if is_dup:
-            continue
-        seen_titles.append(title)
-        result.append(article)
-    if removed:
-        print(f"   → 기사 중복 {removed}건 제거 (확정 {len(result)}건)")
+        else:
+            result.append(article)
+    if len(result) < len(articles):
+        print(f"   → 기사 중복 {len(articles) - len(result)}건 제거 (확정 {len(result)}건)")
     return result
 
 # ── RSS 수집 ───────────────────────────────────────
@@ -1661,7 +1672,7 @@ def main():
                 break
             print(f"   🔄 중복 {len(dup_indices)}건 감지 → 재생성 요청 (시도 {attempt+1}/{MAX_RETRY+1})...")
 
-        # 3-2. 제목 유사도 기반 최종 중복 제거
+        # 3-2. 같은 사건 중복 제거 (출처·제목)
         articles = deduplicate_articles(articles)
 
         # 3-2-1. 원문 대조 → 지적 문장 부분 수정 → 재대조 → 보류 (2026-11-10, 비공개 시험 4회 후 반영)
@@ -1680,8 +1691,12 @@ def main():
             print(f"   🔁 보충 {refill}차: {ARTICLE_COUNT}건 생성...")
             try:
                 LAST_HELD[:] = []
-                more = generate_articles_with_claude(raw_news, recent_topics + avoid, event_memory, sojaetimes_briefing)
+                # 이미 확정된 기사가 쓴 자료는 빼고 보여 준다 — 같은 사건을 다시 고르지 않게 (2026-12-24)
+                used = {l.get("title") for a in articles for l in a.get("source_links") or []}
+                fresh = [n for n in raw_news if n.get("title") not in used]
+                more = generate_articles_with_claude(fresh, recent_topics + avoid, event_memory, sojaetimes_briefing)
                 more = [m for m in more if not check_duplicate_articles([m], recent_topics, event_memory)]
+                more = deduplicate_articles(articles + more)[len(articles):]  # 원문 대조 전에 걸러 토큰을 아낀다
                 more, recs2 = 원문검증.verify_all(more, 원문검증.source_lookup(raw_news, sojaetimes_briefing))
                 held_titles += [r["title"] for r in recs2 if r["hold"]] + list(LAST_HELD)
                 articles = deduplicate_articles(articles + more)
