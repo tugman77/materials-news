@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:16:45 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:10:19 +0900</lastBuildDate>
+    <item>
+      <title>중국, 보행로봇·핵심기술 수출 허가제</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-26-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-26-0.html</guid>
+      <category>글로벌</category>
+      <description>중국이 12월 29일부터 일정 성능 이상의 보행로봇과 관련 기술 수출에 사전 허가를 요구한다. 손 설계와 동작 제어, AI 학습 체계도 대상에 포함돼 국내 로봇 개발기관의 기술 조달에 영향을 줄 수 있다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>지멘스, 마스크 보정에 군집학습 적용</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-26-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-26-1.html</guid>
+      <category>반도체소재</category>
+      <description>지멘스가 반도체 마스크 합성에 단조 기계학습을 적용하는 방법과 사례를 소개했다. 공개 자료는 엄밀한 전면 ILT 대비 처리 가속과 특정 보정 사례의 치수 균일도 개선을 제시하면서 별도 정확도 검증을 강조했다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>도쿄대, 피부 부착형 전기변색막 개발</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-26-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-26-2.html</guid>
+      <category>산업재</category>
+      <description>도쿄대 연구진이 얇은 전해질과 전도성 고분자로 피부에 붙이는 전기변색 디스플레이를 개발했다. 신축성과 수분 투과 특성을 함께 구현했지만 색 표현과 장기간 피부 사용 검증은 과제로 남았다.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>미중 무역휴전 7월까지 연장…반도체법 거부권 변수</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-25-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌</category>
       <description>유럽연합 집행위원회가 핵심원료 공급 부족에 대응해 금속 스크랩의 역외 반출을 제한할 권한을 추진한다. 폐기물의 재사용 원료 인정 기준을 통일하고 전기·전자 폐기물 관리제도도 개편하는 구상이다.</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ReRAM 쓰기 잡음 활용한 칩 학습 실증</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-16-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-16-2.html</guid>
-      <category>반도체소재</category>
-      <description>프랑스 연구진이 ReRAM의 쓰기 편차를 학습에 이용하는 기술을 공개했다. 사전 학습한 모델을 칩에서 적응시키는 방식으로, 기존 연구 대비 저장 데이터와 메모리 쓰기 횟수를 줄였다.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>CMP 슬러리, 공급 중 입자 응집 감지 과제</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-15-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-15-0.html</guid>
-      <category>반도체소재</category>
-      <description>CMP 슬러리의 입자 응집을 공급 중에 감지하고 교정하는 통합 관리 방안이 제시됐다. 농도·밀도 측정만으로 잡기 어려운 일시적 이상을 실제 사용 지점 가까이에서 확인하자는 제안이다.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>솔룸신소재, 10㎛ STS 포일 양산 포상</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-15-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-15-1.html</guid>
-      <category>산업재</category>
-      <description>솔룸신소재가 10㎛급 스테인리스 포일 양산 기술로 국무총리표창을 받았다. 지름이 다른 롤을 사용하는 독자 압연 기술을 바탕으로 전고체전지와 정밀 전자기기용 소재를 개발하고 있다.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
