@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:15:47 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:15:33 +0900</lastBuildDate>
+    <item>
+      <title>E-순환 인증, 내년 수리 용이성 시범평가</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-28-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-28-0.html</guid>
+      <category>글로벌</category>
+      <description>E-순환거버넌스가 2027년 인증 신청 제품에 수리 용이성 평가를 시범 적용한다. EU 에코디자인 규정 등 환경규제 변화에 대응해 재활용 중심 평가를 제품 수명 연장 영역으로 넓힌다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>켐트로스 PR 소재 확대, 공급 실적이 관건</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-28-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-28-1.html</guid>
+      <category>반도체소재</category>
+      <description>한국IR협의회가 켐트로스의 포토레지스트 소재 매출 확대를 성장 요인으로 제시했다. 고객사 인증과 양산 적용 범위가 전망의 실현 여부를 가를 변수다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>삼성 히트펌프, 열교환기 이중 코팅 적용</title>
+      <link>https://www.materialtimes.co.kr/news/2026-12-28-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-28-2.html</guid>
+      <category>산업재</category>
+      <description>삼성전자가 냉방·바닥 난방·급탕을 결합한 EHS 올인원을 국내 출시한다. 열교환기에 친수·부식 방지 코팅을 적용했으며, 회사는 소재에 대한 염수 분사 시험 결과를 제시했다.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>포스코퓨처엠, 흑연으로 공급계약 변경</title>
       <link>https://www.materialtimes.co.kr/news/2026-12-27-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌</category>
       <description>EU가 추진하는 산업가속화법 수정안에서 한국·일본산 자동차 부품의 우대 적용이 제외될 가능성이 커졌다. 배터리 셀·양극재 등 소재까지 역내 생산 요건이 단계적으로 확대될 경우 국내 소재 공급망에 새로운 비관세장벽이 형성될 전망이다.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>High-NA EUV 스티칭 과제, Albany 소재·공정 생태계로 대응</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-18-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-18-1.html</guid>
-      <category>반도체소재</category>
-      <description>하이-NA EUV 노광 장비는 하프필드 스티칭 공정 과제를 안고 있으며 레지스트·마스크·계측 등 소재·공정 전반의 협력 없이는 양산 전환이 어렵다는 평가가 나온다. 뉴욕 올버니에 ASML 하이-NA 장비를 중심으로 IBM·라피더스·마이크론이 참여하는 100억 달러 규모 공동 개발 생태계가 구축 중이다.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>imec, 3D NAND 30nm Z-피치 전하포획층 분리 기술 실증</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-17-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-17-0.html</guid>
-      <category>반도체소재</category>
-      <description>imec이 2026 IEDM에서 면적선택증착(ASD) 기반 전하포획층 분리와 에어갭 통합 기술을 발표했다. 30nm Z-피치 조건에서 프로그램 보존 손실을 90% 개선하는 성과를 확인했다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>국내 석화업계, 하드카본·실리콘 음극재·CNT 사업 본격화</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-17-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-17-1.html</guid>
-      <category>산업재</category>
-      <description>중국발 공급과잉으로 범용 석유화학 수익성이 떨어지자 국내 화학기업들이 배터리 소재로 전환을 가속하고 있다. 애경케미칼은 나트륨이온배터리용 하드카본 증산을, HS효성첨단소재는 실리콘 음극재 울산 공장을, 금호석유화학은 탄소나노튜브 도전재 사업화를 추진한다.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
