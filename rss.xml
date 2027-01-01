@@ -6,7 +6,31 @@
     <atom:link href="https://www.materialtimes.co.kr/rss.xml" rel="self" type="application/rss+xml" />
     <description>반도체 · 첨단소재 · 희귀금속 · 산업재 전문 미디어</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:27:25 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:12:31 +0900</lastBuildDate>
+    <item>
+      <title>관세·역내산 우대, 소재 수출 변수로</title>
+      <link>https://www.materialtimes.co.kr/news/2027-01-02-0.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2027-01-02-0.html</guid>
+      <category>글로벌</category>
+      <description>국내 산업계가 새해 수출 변수로 추가 관세와 역내산 우대 정책을 꼽았다. 철강·석유화학·기계 업종은 공급과잉과 통상 부담이 겹치는 반면, 반도체 투자 확대가 국내 장비 수주로 연결될지는 과제로 남았다.</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>동공업조합, 전력부품용 내열 동합금 기획</title>
+      <link>https://www.materialtimes.co.kr/news/2027-01-02-1.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2027-01-02-1.html</guid>
+      <category>산업재</category>
+      <description>한국동공업협동조합이 전기차·데이터센터 전력부품용 내열 동합금 개발 과제를 정부 R&amp;D 기획사업에 신청했다. 과제 발굴에서 공동 개발과 제품화로 이어지는 사업화 체계 구축을 추진한다.</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>안성 반도체 소부장 산단 계획 승인</title>
+      <link>https://www.materialtimes.co.kr/news/2027-01-02-2.html</link>
+      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2027-01-02-2.html</guid>
+      <category>반도체소재</category>
+      <description>안성 반도체 소부장 산업단지가 계획 승인을 받아 보상 절차에 들어간다. 한국산업단지공단이 사업을 시행하며, 올해 상반기 감정평가와 협의보상을 추진한다.</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>美 수출통제법 발효, 중국 단계별 보복 채비</title>
       <link>https://www.materialtimes.co.kr/news/2027-01-01-0.html</link>
@@ -222,30 +246,6 @@
       <category>글로벌</category>
       <description>중국이 지난해가 아닌 지난 11월 미국에 갈륨 505㎏을 수출한 것으로 집계됐다. 대미 수출 제한의 한시 유예 속에 나온 선적으로, 수출허가제는 유지된다.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>인피니언·레조낙, 200㎜ SiC 공급 계약</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-22-1.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-22-1.html</guid>
-      <category>반도체소재</category>
-      <description>인피니언과 레조낙이 200㎜ SiC 에피택셜 소재의 다년 공급 계약을 체결했다. 인피니언의 웨이퍼 대구경 전환과 공급처 다변화를 지원하는 계약이다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>신화인터텍, 초박형 OLED 편광필름 출시 예고</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-22-2.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-22-2.html</guid>
-      <category>산업재</category>
-      <description>신화인터텍이 허드슨첨단소재코리아와 개발 중인 OLED용 액정형 편광필름을 2027년 상반기 출시한다. 기존 대비 두께를 20% 줄였으며 코팅·합지를 담당한다.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>마이크론, 뉴욕 HBM 패키징에 250억 달러</title>
-      <link>https://www.materialtimes.co.kr/news/2026-12-21-0.html</link>
-      <guid isPermaLink="true">https://www.materialtimes.co.kr/news/2026-12-21-0.html</guid>
-      <category>반도체소재</category>
-      <description>마이크론이 뉴욕주 마시에 HBM 첨단 패키징 거점을 조성한다. 기존 클린룸을 활용한 시험생산과 신규 시설 건설을 추진하고, 울프스피드와 소재·소자 공동개발도 진행한다.</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
